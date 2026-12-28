@@ -28,3 +28,17 @@ excluded.txt
 config.sha256
 player-mode.txt
 recording.disabled
+# Locally installed state and optional release-only soundtrack files
+/history/Audio/*.wav
+/history/*.json
+/history/*.request
+/history/heat-v1/
+/history/pw-runtime/
+/history/analyzer/
+/pro-heat-v1/
+**/__pycache__/
+*.pyc
+*.dem*
+*.pem
+faceit-access.json
+pro-feed.json

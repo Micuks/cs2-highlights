@@ -2,31 +2,32 @@
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:local="clr-namespace:CsHighlights.Player"
-        Title="CS2 精彩时刻" Background="#121316" Foreground="#F5F5F6"
-        FontFamily="Segoe UI,Microsoft YaHei UI" FontSize="14" UseLayoutRounding="True"
+        Title="CS2 精彩时刻" Background="#121317" Foreground="#F5F5F6"
+        FontFamily="Segoe UI,Microsoft YaHei UI" FontSize="13" TextOptions.TextFormattingMode="Display" UseLayoutRounding="True"
         WindowStartupLocation="CenterScreen" MinWidth="850" MinHeight="520">
   <Window.Resources>
-    <SolidColorBrush x:Key="Muted" Color="#ADAEB7"/>
-    <SolidColorBrush x:Key="Accent" Color="#FF5364"/>
-    <SolidColorBrush x:Key="Mint" Color="#63DFCD"/>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="Compact.xaml"/>
+      </ResourceDictionary.MergedDictionaries>
     <Style TargetType="Button">
       <Setter Property="Foreground" Value="#F5F5F6"/>
       <Setter Property="Background" Value="#2B2C31"/>
       <Setter Property="BorderBrush" Value="Transparent"/>
-      <Setter Property="Padding" Value="15,7"/>
+      <Setter Property="Padding" Value="10,4"/>
       <Setter Property="HorizontalContentAlignment" Value="Center"/>
       <Setter Property="Cursor" Value="Hand"/>
       <Setter Property="FontWeight" Value="SemiBold"/>
-      <Setter Property="MinHeight" Value="37"/>
+      <Setter Property="MinHeight" Value="30"/>
       <Setter Property="Template">
         <Setter.Value>
           <ControlTemplate TargetType="Button">
             <Grid>
-              <Border x:Name="Chrome" CornerRadius="6" BorderThickness="1" BorderBrush="{TemplateBinding BorderBrush}"
+              <Border x:Name="Chrome" CornerRadius="4" BorderThickness="1" BorderBrush="{TemplateBinding BorderBrush}"
                       Background="{TemplateBinding Background}" Padding="{TemplateBinding Padding}">
                 <ContentPresenter VerticalAlignment="Center" HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"/>
               </Border>
-              <Border x:Name="Hover" CornerRadius="6" Background="Transparent" IsHitTestVisible="False"/>
+              <Border x:Name="Hover" CornerRadius="4" Background="Transparent" IsHitTestVisible="False"/>
             </Grid>
             <ControlTemplate.Triggers>
               <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Hover" Property="Background" Value="#19FFFFFF"/></Trigger>
@@ -38,10 +39,100 @@
         </Setter.Value>
       </Setter>
     </Style>
+    <Style x:Key="VideoCard" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+      <Setter Property="VerticalAlignment" Value="Top"/>
+      <Setter Property="Padding" Value="0"/>
+      <Setter Property="Margin" Value="5,0,5,10"/>
+      <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+      <Setter Property="AutomationProperties.Name" Value="{Binding Description}"/>
+      <Setter Property="ToolTip" Value="{Binding Description}"/>
+      <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button">
+        <Border x:Name="Frame" CornerRadius="4" BorderThickness="1" BorderBrush="#272A32" Background="{StaticResource Panel}">
+          <Grid>
+            <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+            <Border Background="#111217">
+              <Grid>
+                <Viewbox Stretch="Uniform">
+                  <Grid Width="480" Height="270">
+                    <Path Data="M0,58 L28,2 46,2 18,58 Z M54,2 L94,30 26,58 Z" Fill="#30343E" Stretch="Uniform" Width="68"/>
+                    <Image Source="{Binding Cover}" Stretch="UniformToFill" RenderOptions.BitmapScalingMode="HighQuality"/>
+                  </Grid>
+                </Viewbox>
+                <Border x:Name="BestBadge" Background="#E60F1116" HorizontalAlignment="Left" VerticalAlignment="Top" Padding="6,1" CornerRadius="3" Margin="7">
+                  <TextBlock Style="{StaticResource KMark}" Text="{Binding Best}"/>
+                </Border>
+                <Border x:Name="RhythmBadge" HorizontalAlignment="Right" VerticalAlignment="Top" Visibility="Collapsed"
+                        Background="#E60F1116" Padding="5,4" Margin="7" CornerRadius="3" ToolTip="含节奏版">
+                  <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE8D6;" FontSize="13" Foreground="{StaticResource Mint}"/>
+                </Border>
+                <Border x:Name="DurationBadge" Background="#D90A0A0F" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="7" Padding="5,1" CornerRadius="3">
+                  <TextBlock Text="{Binding Length}" FontSize="12" Foreground="White"/>
+                </Border>
+                <Border x:Name="SourceMark" Background="#E60F1116" HorizontalAlignment="Left" VerticalAlignment="Bottom" Margin="7" Padding="5,1" CornerRadius="3">
+                  <TextBlock Text="{Binding SourceBadge}" FontSize="12" Foreground="{StaticResource Mint}"/>
+                </Border>
+                <Grid x:Name="HoverPlay" Visibility="Collapsed" HorizontalAlignment="Center" VerticalAlignment="Center">
+                  <Ellipse Fill="#DFEF4658" Width="46" Height="46"/>
+                  <Path Data="M0,0 L16,10 0,20 Z" Fill="White" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="4,0,0,0"/>
+                </Grid>
+              </Grid>
+            </Border>
+            <DockPanel Grid.Row="1" Height="38" Margin="10,0">
+              <TextBlock DockPanel.Dock="Right" Text="{Binding ShortDate}" FontSize="12" Foreground="{StaticResource Muted}" VerticalAlignment="Center" FontWeight="Normal" Margin="6,0,0,0"/>
+              <TextBlock Text="{Binding Heading}" VerticalAlignment="Center" FontSize="14" TextTrimming="CharacterEllipsis"/>
+            </DockPanel>
+          </Grid>
+        </Border>
+        <ControlTemplate.Triggers>
+          <DataTrigger Binding="{Binding Best}" Value="—"><Setter TargetName="BestBadge" Property="Visibility" Value="Collapsed"/></DataTrigger>
+          <DataTrigger Binding="{Binding Length}" Value="—"><Setter TargetName="DurationBadge" Property="Visibility" Value="Collapsed"/></DataTrigger>
+          <DataTrigger Binding="{Binding HasRhythm}" Value="True"><Setter TargetName="RhythmBadge" Property="Visibility" Value="Visible"/></DataTrigger>
+          <DataTrigger Binding="{Binding SourceBadge}" Value=""><Setter TargetName="SourceMark" Property="Visibility" Value="Collapsed"/></DataTrigger>
+          <DataTrigger Binding="{Binding Current}" Value="True"><Setter TargetName="Frame" Property="BorderBrush" Value="#A74550"/></DataTrigger>
+          <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Frame" Property="BorderBrush" Value="{StaticResource Accent}"/>
+            <Setter TargetName="HoverPlay" Property="Visibility" Value="Visible"/></Trigger>
+          <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="Frame" Property="BorderBrush" Value="{StaticResource Mint}"/>
+            <Setter TargetName="HoverPlay" Property="Visibility" Value="Visible"/></Trigger>
+        </ControlTemplate.Triggers>
+      </ControlTemplate></Setter.Value></Setter>
+    </Style>
+    <Style x:Key="LibraryViewport" TargetType="ListBox">
+      <Setter Property="VirtualizingPanel.IsVirtualizing" Value="True"/>
+      <Setter Property="VirtualizingPanel.VirtualizationMode" Value="Recycling"/>
+      <Setter Property="VirtualizingPanel.ScrollUnit" Value="Pixel"/>
+      <Setter Property="VirtualizingPanel.CacheLength" Value="0.5"/>
+      <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ListBox">
+        <ScrollViewer x:Name="PART_ScrollViewer" CanContentScroll="True" Focusable="False" PanningMode="VerticalOnly"
+                      VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+          <ItemsPresenter/>
+        </ScrollViewer>
+      </ControlTemplate></Setter.Value></Setter>
+      <Setter Property="ItemContainerStyle"><Setter.Value><Style TargetType="ListBoxItem">
+        <Setter Property="Focusable" Value="False"/>
+        <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ListBoxItem">
+          <ContentPresenter/>
+        </ControlTemplate></Setter.Value></Setter>
+      </Style></Setter.Value></Setter>
+    </Style>
+    <Style x:Key="CardStream" TargetType="ListBox" BasedOn="{StaticResource LibraryViewport}">
+      <Setter Property="Margin" Value="-5,0,-5,0"/>
+      <Setter Property="VirtualizingPanel.CacheLengthUnit" Value="Item"/>
+      <Setter Property="VirtualizingPanel.CacheLength" Value="1"/>
+      <Setter Property="ItemTemplate"><Setter.Value><DataTemplate>
+        <ItemsControl ItemsSource="{Binding}">
+          <ItemsControl.ItemsPanel><ItemsPanelTemplate>
+            <UniformGrid Rows="1" Columns="{Binding Tag,RelativeSource={RelativeSource AncestorType=ListBox}}"/>
+          </ItemsPanelTemplate></ItemsControl.ItemsPanel>
+          <ItemsControl.ItemTemplate><DataTemplate>
+            <Button Click="OpenCard" Style="{StaticResource VideoCard}"/>
+          </DataTemplate></ItemsControl.ItemTemplate>
+        </ItemsControl>
+      </DataTemplate></Setter.Value></Setter>
+    </Style>
     <Style x:Key="Glyph" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
       <Setter Property="FontFamily" Value="Segoe MDL2 Assets"/>
-      <Setter Property="FontSize" Value="17"/>
-      <Setter Property="Width" Value="36"/>
+      <Setter Property="FontSize" Value="15"/>
+      <Setter Property="Width" Value="32"/>
       <Setter Property="Padding" Value="0"/>
       <Setter Property="Background" Value="Transparent"/>
       <Setter Property="FontWeight" Value="Normal"/>
@@ -49,16 +140,16 @@
     </Style>
     <Style x:Key="PageTab" TargetType="TabItem">
       <Setter Property="Foreground" Value="{StaticResource Muted}"/>
-      <Setter Property="FontSize" Value="16"/><Setter Property="FontWeight" Value="SemiBold"/>
+      <Setter Property="FontSize" Value="14"/><Setter Property="FontWeight" Value="SemiBold"/>
       <Setter Property="Cursor" Value="Hand"/>
       <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="TabItem">
-        <Grid Width="124" Background="Transparent">
-          <Border x:Name="Outline" Margin="2,8" BorderThickness="1" CornerRadius="5"/>
+        <Grid Background="Transparent" MinWidth="80">
+          <Border x:Name="Outline" Margin="2,6" BorderThickness="1" CornerRadius="5"/>
           <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
-            <TextBlock FontFamily="Segoe MDL2 Assets" Text="{TemplateBinding Tag}" Margin="0,2,9,0" VerticalAlignment="Center"/>
+            <TextBlock FontFamily="Segoe MDL2 Assets" Text="{TemplateBinding Tag}" Margin="0,1,6,0" FontSize="14" VerticalAlignment="Center"/>
             <ContentPresenter ContentSource="Header" VerticalAlignment="Center"/>
           </StackPanel>
-          <Border x:Name="Underline" Height="3" Width="90" VerticalAlignment="Bottom" CornerRadius="2"/>
+          <Border x:Name="Underline" Height="2" Margin="10,0" VerticalAlignment="Bottom" CornerRadius="2"/>
         </Grid>
         <ControlTemplate.Triggers>
           <Trigger Property="IsMouseOver" Value="True"><Setter Property="Foreground" Value="White"/></Trigger>
@@ -70,12 +161,25 @@
       </ControlTemplate></Setter.Value></Setter>
     </Style>
     <Style x:Key="Card" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
-      <Setter Property="Background" Value="Transparent"/><Setter Property="Padding" Value="9"/>
-      <Setter Property="HorizontalContentAlignment" Value="Stretch"/><Setter Property="Margin" Value="0,0,0,6"/>
+      <Setter Property="Background" Value="Transparent"/><Setter Property="Padding" Value="6"/>
+      <Setter Property="HorizontalContentAlignment" Value="Stretch"/><Setter Property="Margin" Value="0,0,0,2"/>
       <Style.Triggers>
         <Trigger Property="Tag" Value="active">
-          <Setter Property="Background" Value="#352328"/><Setter Property="BorderBrush" Value="#AD414E"/>
+          <Setter Property="Background" Value="#34232A"/><Setter Property="BorderBrush" Value="#5C333C"/>
           <Setter Property="Foreground" Value="#FF7885"/>
+        </Trigger>
+      </Style.Triggers>
+    </Style>
+    <Style x:Key="VersionOption" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+      <Setter Property="FontSize" Value="12"/>
+      <Setter Property="MinHeight" Value="26"/>
+      <Setter Property="Padding" Value="2,2"/>
+      <Setter Property="Foreground" Value="{StaticResource Muted}"/>
+      <Setter Property="Background" Value="Transparent"/>
+      <Style.Triggers>
+        <Trigger Property="Tag" Value="active">
+          <Setter Property="Foreground" Value="{StaticResource Mint}"/>
+          <Setter Property="Background" Value="#203B3C"/>
         </Trigger>
       </Style.Triggers>
     </Style>
@@ -90,7 +194,7 @@
       </ControlTemplate></Setter.Value></Setter>
     </Style>
     <Style TargetType="ComboBox">
-      <Setter Property="Foreground" Value="White"/><Setter Property="Height" Value="39"/>
+      <Setter Property="Foreground" Value="White"/><Setter Property="Height" Value="34"/>
       <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ComboBox">
         <Grid>
           <ToggleButton IsChecked="{Binding IsDropDownOpen,RelativeSource={RelativeSource TemplatedParent},Mode=TwoWay}"
@@ -112,6 +216,7 @@
         </Grid>
       </ControlTemplate></Setter.Value></Setter>
     </Style>
+    </ResourceDictionary>
   </Window.Resources>
   <Grid Background="{Binding Background, RelativeSource={RelativeSource AncestorType=Window}}">
     <Grid x:Name="Surface">
@@ -145,63 +250,85 @@
         </Style>
       </Grid.Resources>
       <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition/></Grid.RowDefinitions>
-      <Border x:Name="TopBar" Background="#191A1E" BorderThickness="0,0,0,1" BorderBrush="#292A30" Height="76" Padding="22,0">
+      <Border x:Name="TopBar" Background="#17191E" BorderThickness="0,0,0,1" BorderBrush="{StaticResource Edge}" Height="48" Padding="14,0">
         <DockPanel>
-          <StackPanel x:Name="Brand" Orientation="Horizontal" Width="310">
-            <Path Width="34" Height="22" Stretch="Uniform" Fill="{StaticResource Accent}" Data="M0,58 L28,2 46,2 18,58 Z M54,2 L94,30 26,58 Z"/>
-            <TextBlock Text="CS2" FontFamily="Arial" FontWeight="Black" FontStyle="Italic" FontSize="23" Margin="10,0" VerticalAlignment="Center"/>
-            <TextBlock Text="精彩时刻" FontWeight="Bold" FontSize="18" VerticalAlignment="Center"/>
+          <StackPanel Orientation="Horizontal" Margin="0,0,20,0">
+            <Path Width="26" Height="18" Stretch="Uniform" Fill="{StaticResource Accent}" Data="M0,58 L28,2 46,2 18,58 Z M54,2 L94,30 26,58 Z"/>
+            <TextBlock Text="CS2" FontFamily="Arial" FontWeight="Black" FontStyle="Italic" FontSize="18" Margin="8,0,9,0" VerticalAlignment="Center"/>
+            <TextBlock Text="精彩时刻" FontWeight="SemiBold" FontSize="15" VerticalAlignment="Center"/>
+            <Border Background="#34363E" Width="1" Height="18" Margin="20,0,0,0"/>
           </StackPanel>
           <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center">
-            <Button x:Name="Reveal" Click="ShowFile"><StackPanel Orientation="Horizontal">
-              <Path Data="M1,14 L1,2 Q1,1 2,1 L6,1 8,3 15,3 Q16,3 16,4 L16,6 M1,14 L4,6 18,6 15,14 Z" Stroke="White" StrokeThickness="1.3" StrokeLineJoin="Round" Margin="0,1,8,0" VerticalAlignment="Center"/>
-              <TextBlock x:Name="FolderLabel" Text="打开文件位置"/></StackPanel></Button>
-            <Button x:Name="Share" Background="#F64658" Margin="10,0" Padding="21,7" Click="OpenShare">
-              <StackPanel Orientation="Horizontal"><TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE72D;" Margin="0,1,8,0" VerticalAlignment="Center"/><TextBlock Text="分享"/></StackPanel>
+            <Button x:Name="ToggleRail" Style="{StaticResource Glyph}" Click="ToggleChapters" ToolTip="收起片段栏（V）">
+              <Path Stroke="{Binding Foreground,RelativeSource={RelativeSource AncestorType=Button}}" StrokeThickness="1.3"
+                    StrokeLineJoin="Round" Data="M1,1 L17,1 17,14 1,14 Z M6,1 L6,14"/>
+            </Button>
+            <Button x:Name="Reveal" Style="{StaticResource Glyph}" Click="ShowFile" ToolTip="{Binding Text,ElementName=FolderLabel}">
+              <Grid>
+                <Path Data="M1,14 L1,2 Q1,1 2,1 L6,1 8,3 15,3 Q16,3 16,4 L16,6 M1,14 L4,6 18,6 15,14 Z" Stroke="{StaticResource PrimaryText}" StrokeThickness="1.3" StrokeLineJoin="Round"/>
+                <TextBlock x:Name="FolderLabel" Text="打开文件位置" Visibility="Collapsed"/>
+              </Grid>
             </Button>
             <Button x:Name="Settings" Style="{StaticResource Glyph}" Content="&#xE713;" ToolTip="播放设置" Click="OpenSettings"/>
+            <Button x:Name="Share" Background="#E73D50" Margin="10,0,0,0" Padding="12,2" Click="OpenShare">
+              <StackPanel Orientation="Horizontal"><TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE72D;" Margin="0,0,6,0" VerticalAlignment="Center"/><TextBlock Text="分享"/></StackPanel>
+            </Button>
           </StackPanel>
-          <!-- Keep the video mounted when changing tabs. Unloading closes MediaElement. -->
-          <TabControl x:Name="Pages" SelectedIndex="0" HorizontalAlignment="Left" Margin="-17,0,0,0"
+          <!-- Switching tabs keeps MediaElement mounted and paused. -->
+          <TabControl x:Name="Pages" SelectedIndex="0" HorizontalAlignment="Left" Margin="-10,0,0,0"
                       ItemContainerStyle="{StaticResource PageTab}" AutomationProperties.Name="播放器页面">
             <TabControl.Template><ControlTemplate TargetType="TabControl">
               <StackPanel Orientation="Horizontal" IsItemsHost="True" KeyboardNavigation.TabNavigation="Once"/>
             </ControlTemplate></TabControl.Template>
-            <TabItem x:Name="PlaybackTab" Header="集锦播放" Tag="&#xE714;"/>
-            <TabItem x:Name="HistoryTab" Header="历史对局" Tag="&#xE823;"/>
+            <TabItem x:Name="PlaybackTab" Header="播放" Tag="&#xE768;"/>
+            <TabItem x:Name="GalleryTab" Header="集锦" Tag="&#xE714;"/>
+            <TabItem x:Name="HistoryTab" Header="历史对局" Tag="&#xE823;" Width="106"/>
+            <TabItem x:Name="HeatTab" Header="热力图" Tag="&#xE909;" Width="96"/>
           </TabControl>
         </DockPanel>
       </Border>
-      <Grid Grid.Row="1" x:Name="Body" Margin="22">
+      <Grid Grid.Row="1" x:Name="Body">
         <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition/></Grid.ColumnDefinitions>
-        <Border x:Name="Rail" Width="292" Margin="0,0,22,0" CornerRadius="9" BorderBrush="#292A30" BorderThickness="1" Background="#1C1D21">
+        <Border x:Name="Rail" Width="240" BorderBrush="{StaticResource Edge}" BorderThickness="0,0,1,0" Background="#17191E">
           <DockPanel>
-            <Border DockPanel.Dock="Top" BorderThickness="0,0,0,1" BorderBrush="#303136" Padding="18,14">
+            <Border DockPanel.Dock="Top" BorderThickness="0,0,0,1" BorderBrush="{StaticResource Edge}" Padding="12,12,12,10">
               <StackPanel>
-                <TextBlock x:Name="Map" FontSize="19" FontWeight="Bold" TextTrimming="CharacterEllipsis"/>
-                <TextBlock x:Name="Date" Foreground="{StaticResource Muted}" FontSize="13" Margin="0,4,0,0"/>
+                <DockPanel LastChildFill="True">
+                  <TextBlock x:Name="VersionLabel" DockPanel.Dock="Right" VerticalAlignment="Center" Foreground="{StaticResource Mint}" FontSize="12" Margin="8,0,0,0"/>
+                  <TextBlock x:Name="Map" FontSize="16" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/>
+                </DockPanel>
+                <TextBlock x:Name="Date" Foreground="{StaticResource Muted}" FontSize="12" Margin="0,3,0,0"/>
+                <Border x:Name="VersionSwitch" Margin="0,10,0,0" Background="#0F1014" Padding="2" CornerRadius="5" Visibility="Collapsed">
+                  <UniformGrid Rows="1" AutomationProperties.Name="播放版本">
+                    <Button x:Name="OriginalVersion" Content="原片" Style="{StaticResource VersionOption}" ToolTip="原始素材" Click="SwitchVersion"/>
+                    <Button x:Name="CutVersion" Content="原声" Style="{StaticResource VersionOption}" ToolTip="原声精剪" Click="SwitchVersion"/>
+                    <Button x:Name="RhythmVersion" Content="节奏" Style="{StaticResource VersionOption}" ToolTip="节奏版" Click="SwitchVersion"/>
+                  </UniformGrid>
+                </Border>
               </StackPanel>
             </Border>
-            <DockPanel DockPanel.Dock="Top" Margin="18,14,18,0">
-              <TextBlock Text="本局片段" FontWeight="SemiBold"/>
-              <TextBlock x:Name="Stats" Foreground="{StaticResource Muted}" FontSize="12" HorizontalAlignment="Right" VerticalAlignment="Center"/>
+            <DockPanel DockPanel.Dock="Top" Margin="12,6,6,4">
+              <Button x:Name="Export" DockPanel.Dock="Right" Padding="6,2" Background="Transparent" ToolTip="导出当前回合" Click="ExportChapter">
+                <StackPanel Orientation="Horizontal">
+                  <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE896;" VerticalAlignment="Center" Margin="0,0,5,0"/>
+                  <TextBlock x:Name="ExportLabel" FontSize="12"/>
+                </StackPanel>
+              </Button>
+              <TextBlock x:Name="Stats" Foreground="{StaticResource Muted}" FontSize="12" VerticalAlignment="Center"/>
             </DockPanel>
-            <Button DockPanel.Dock="Bottom" x:Name="Export" Margin="14,10,14,16" BorderBrush="#46484F" Background="Transparent" Click="ExportChapter">
-              <StackPanel Orientation="Horizontal"><TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE896;" VerticalAlignment="Center" Margin="0,0,9,0"/><TextBlock x:Name="ExportLabel"/></StackPanel>
-            </Button>
-            <ScrollViewer x:Name="ChapterScroll" VerticalScrollBarVisibility="Auto" Padding="10,12,10,0" HorizontalScrollBarVisibility="Disabled">
+            <ScrollViewer x:Name="ChapterScroll" VerticalScrollBarVisibility="Auto" Padding="6,0,6,6" HorizontalScrollBarVisibility="Disabled">
               <StackPanel x:Name="Cards"/>
             </ScrollViewer>
           </DockPanel>
         </Border>
-        <Border Grid.Column="1" Background="#1C1D21" CornerRadius="9" ClipToBounds="True">
+        <Border Grid.Column="1" Background="#08090B" ClipToBounds="True">
           <Grid>
             <Grid.RowDefinitions><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
-            <Border Background="#060608" CornerRadius="8,8,0,0" x:Name="Stage" MouseLeftButtonDown="StageClick" Cursor="Hand">
+            <Border Background="#060608" x:Name="Stage" MouseLeftButtonDown="StageClick" Cursor="Hand">
               <Grid>
                 <MediaElement x:Name="Video" Stretch="Uniform" LoadedBehavior="Manual" UnloadedBehavior="Close" ScrubbingEnabled="True" Volume=".7" MediaOpened="Opened" MediaFailed="Failed" MediaEnded="Ended"/>
-                <Ellipse x:Name="Center" Width="67" Height="67" Fill="#A8101114" Stroke="#55FFFFFF"/>
-                <Path x:Name="CenterArrow" Fill="White" Data="M0,0 L21,13 0,26 Z" Margin="6,0,0,0" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                <Ellipse x:Name="Center" Width="54" Height="54" Fill="#A8101114" Stroke="#55FFFFFF"/>
+                <Path x:Name="CenterArrow" Fill="White" Data="M0,0 L17,11 0,22 Z" Margin="6,0,0,0" HorizontalAlignment="Center" VerticalAlignment="Center"/>
                 <Grid x:Name="Empty" Visibility="Collapsed" Background="#16171B" Cursor="Arrow">
                   <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
                     <TextBlock Text="&#xE8B2;" FontFamily="Segoe MDL2 Assets" FontSize="44" Foreground="#787C87" HorizontalAlignment="Center"/>
@@ -212,116 +339,400 @@
                 </Grid>
               </Grid>
             </Border>
-            <Border x:Name="Deck" Grid.Row="1" Padding="16,6,16,12" CornerRadius="0,0,9,9" Background="#1C1D21" VerticalAlignment="Bottom">
+            <Border x:Name="EpisodePanel" Width="305" HorizontalAlignment="Right" Visibility="Collapsed"
+                    Margin="8" Padding="6" Background="#F716181D" BorderBrush="#373B44" BorderThickness="1" CornerRadius="6">
+              <DockPanel>
+                <DockPanel DockPanel.Dock="Top" Margin="6,0,0,6">
+                  <Button DockPanel.Dock="Right" Content="&#xE711;" Style="{StaticResource Glyph}" Click="ToggleEpisodes" FontSize="12" ToolTip="收起选集（Esc）"/>
+                  <Button x:Name="AutoNext" DockPanel.Dock="Right" Style="{StaticResource VersionOption}" Padding="8,2"
+                          Content="连续播放 · 关" Click="ToggleAutoNext" ToolTip="播完自动切到下一集，最后一集结束后停止"/>
+                  <TextBlock x:Name="EpisodeTitle" FontWeight="SemiBold" FontSize="14" VerticalAlignment="Center"/>
+                </DockPanel>
+                <ListBox x:Name="EpisodeList" Style="{StaticResource LibraryViewport}" AutomationProperties.Name="选集列表">
+                  <ListBox.ItemTemplate><DataTemplate>
+                    <Button Style="{StaticResource Card}" Click="ChooseEpisode" Tag="{Binding Mark}" ToolTip="{Binding Description}"
+                            AutomationProperties.Name="{Binding Description}">
+                      <DockPanel>
+                        <TextBlock Width="26" Text="{Binding Number}" FontSize="12" VerticalAlignment="Center"/>
+                        <Grid Width="88" Height="50" Background="#0F1014" Margin="0,0,10,0">
+                          <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE714;" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="{StaticResource Muted}"/>
+                          <Image Source="{Binding Cover}" Stretch="UniformToFill"/>
+                          <Border Background="#CE08090B" HorizontalAlignment="Right" VerticalAlignment="Bottom" Padding="4,0">
+                            <TextBlock Text="{Binding Length}" FontSize="11" Foreground="White"/>
+                          </Border>
+                        </Grid>
+                        <StackPanel VerticalAlignment="Center">
+                          <TextBlock Text="{Binding Heading}" TextTrimming="CharacterEllipsis" FontWeight="SemiBold"/>
+                          <TextBlock Text="{Binding Detail}" Margin="0,4,0,0" FontSize="12" Foreground="{StaticResource Muted}" FontWeight="Normal"/>
+                        </StackPanel>
+                      </DockPanel>
+                    </Button>
+                  </DataTemplate></ListBox.ItemTemplate>
+                </ListBox>
+              </DockPanel>
+            </Border>
+            <Border x:Name="Deck" Grid.Row="1" Padding="10,2,10,6" Background="{StaticResource Panel}" VerticalAlignment="Bottom">
               <StackPanel>
-                <local:Timeline x:Name="Track" Margin="0,0,0,2" AutomationProperties.Name="播放进度"/>
+                <local:Timeline x:Name="Track" AutomationProperties.Name="播放进度"/>
                 <DockPanel LastChildFill="False">
+                  <Button x:Name="PriorEpisode" Background="Transparent" Padding="6,0" Click="StepEpisode" AutomationProperties.Name="上一集">
+                    <StackPanel Orientation="Horizontal"><TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE892;" Margin="0,0,5,0" VerticalAlignment="Center"/><TextBlock Text="上一集"/></StackPanel>
+                  </Button>
                   <Button x:Name="Play" Style="{StaticResource Glyph}" Content="&#xE768;" ToolTip="播放 / 暂停（空格）" Click="PlayClick"/>
-                  <Button x:Name="Prev" Style="{StaticResource Glyph}" Content="&#xE892;" ToolTip="上一回合" Click="Previous"/>
-                  <Button x:Name="Next" Style="{StaticResource Glyph}" Content="&#xE893;" ToolTip="下一回合" Click="Following"/>
+                  <Button x:Name="LaterEpisode" Background="Transparent" Padding="6,0" Click="StepEpisode" AutomationProperties.Name="下一集">
+                    <StackPanel Orientation="Horizontal"><TextBlock Text="下一集"/><TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE893;" Margin="5,0,0,0" VerticalAlignment="Center"/></StackPanel>
+                  </Button>
+                  <Button x:Name="EpisodeToggle" Click="ToggleEpisodes" ToolTip="选集（L）" Padding="9,0" Margin="8,0,0,0" Background="#292C33">
+                    <StackPanel Orientation="Horizontal">
+                      <TextBlock Text="选集"/><TextBlock x:Name="EpisodePosition" Margin="7,0,0,0" Foreground="{StaticResource Mint}"/>
+                    </StackPanel>
+                  </Button>
                   <TextBlock Margin="13,0,6,0" VerticalAlignment="Center" FontSize="13" Foreground="{StaticResource Muted}"><Run x:Name="At" Foreground="{StaticResource Mint}" FontWeight="SemiBold">00:00</Run><Run>&#x2002;/&#x2002;</Run><Run x:Name="Duration">00:00</Run></TextBlock>
                   <Button x:Name="Full" DockPanel.Dock="Right" Style="{StaticResource Glyph}" Content="&#xE740;" ToolTip="全屏（F）" Click="Fullscreen"/>
-                  <Slider x:Name="Volume" DockPanel.Dock="Right" Width="74" Margin="6,0,10,0" IsMoveToPointEnabled="True" Maximum="1" Value=".7" VerticalAlignment="Center" AutomationProperties.Name="音量"/>
+                  <Slider Style="{StaticResource VolumeTrack}" x:Name="Volume" DockPanel.Dock="Right" Width="74" Margin="6,0,10,0" IsMoveToPointEnabled="True" Maximum="1" Value=".7" VerticalAlignment="Center" AutomationProperties.Name="音量"/>
                   <Button x:Name="Mute" DockPanel.Dock="Right" Style="{StaticResource Glyph}" Content="&#xE767;" ToolTip="静音（M）" Click="MuteClick"/>
-                  <Button x:Name="Rate" DockPanel.Dock="Right" Content="1×" Width="62" Padding="0" Background="Transparent" ToolTip="播放速度" Click="SpeedClick"/>
+                  <Button x:Name="Rate" DockPanel.Dock="Right" Content="1×" Width="48" Padding="0" Background="Transparent" ToolTip="播放速度" Click="SpeedClick"/>
                   <Button x:Name="Loop" DockPanel.Dock="Right" Style="{StaticResource Glyph}" Content="&#xE8EE;" ToolTip="循环播放" Click="LoopClick"/>
                   <TextBlock x:Name="Format" DockPanel.Dock="Right" Foreground="{StaticResource Muted}" FontSize="12" VerticalAlignment="Center" Margin="0,0,16,0"/>
-                  <TextBlock x:Name="Now" VerticalAlignment="Center" Foreground="#D4D6DA" FontSize="13" Margin="12,0,0,0"/>
+                  <StackPanel x:Name="ChapterSteps" Orientation="Horizontal" Margin="8,0,0,0">
+                    <Button x:Name="Prev" Style="{StaticResource Glyph}" Content="&#xE76B;" FontSize="11" Width="24" ToolTip="上一回合（Shift + ←）" Click="Previous"/>
+                    <TextBlock x:Name="Now" VerticalAlignment="Center" Foreground="#D4D6DA" FontSize="13" Margin="2,0"/>
+                    <Button x:Name="Next" Style="{StaticResource Glyph}" Content="&#xE76C;" FontSize="11" Width="24" ToolTip="下一回合（Shift + →）" Click="Following"/>
+                  </StackPanel>
                 </DockPanel>
               </StackPanel>
             </Border>
           </Grid>
         </Border>
       </Grid>
-      <Grid Grid.Row="1" x:Name="HistoryPage" Visibility="Collapsed" MaxWidth="1240">
+      <local:HeatPage x:Name="HeatView" Grid.Row="1" Visibility="Collapsed"/>
+      <Grid Grid.Row="1" x:Name="GalleryPage" Visibility="Collapsed">
         <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition/></Grid.RowDefinitions>
-        <StackPanel Orientation="Horizontal" Margin="3,0,0,16">
-          <TextBlock Text="本地集锦" FontWeight="Bold" FontSize="20"/>
-          <TextBlock x:Name="HistoryCount" VerticalAlignment="Center" Margin="14,2,0,0" Foreground="{StaticResource Muted}"/>
+        <DockPanel Height="48">
+          <ListBox x:Name="BestFilter" SelectedIndex="0" Style="{StaticResource Kills}" ToolTip="按单回合最高击杀筛选" SelectionChanged="FilterFilms"
+                   AutomationProperties.Name="按单回合最高击杀筛选">
+            <ListBoxItem Content="全部"/><ListBoxItem Content="3K"/><ListBoxItem Content="4K"/><ListBoxItem Content="5K+"/>
+          </ListBox>
+          <ListBox x:Name="FilmOrder" SelectedIndex="0" Width="148" Margin="10,0,0,0" Style="{StaticResource Kills}"
+                   SelectionChanged="FilterFilms" AutomationProperties.Name="集锦排序" ToolTip="按原声精剪文件的修改时间或比赛时间排序">
+            <ListBoxItem Content="最近生成"/><ListBoxItem Content="对局时间"/>
+          </ListBox>
+          <TextBlock x:Name="FilmCount" Margin="12,0,0,0" VerticalAlignment="Center" Foreground="{StaticResource Muted}"/>
+          <TextBlock x:Name="CutStatus" HorizontalAlignment="Right" VerticalAlignment="Center" Foreground="{StaticResource Muted}" FontSize="12"/>
+        </DockPanel>
+        <ListBox x:Name="GalleryList" Grid.Row="1" Style="{StaticResource CardStream}" Tag="3" AutomationProperties.Name="精剪成片"/>
+        <StackPanel x:Name="NoFilms" Grid.Row="1" HorizontalAlignment="Center" VerticalAlignment="Center" Visibility="Collapsed">
+          <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE714;" FontSize="38" Foreground="#787C87" HorizontalAlignment="Center"/>
+          <TextBlock x:Name="NoFilmTitle" FontSize="20" FontWeight="SemiBold" HorizontalAlignment="Center" Margin="0,14,0,8"/>
+          <TextBlock x:Name="NoFilmNote" Foreground="{StaticResource Muted}" TextAlignment="Center" TextWrapping="Wrap"/>
+          <Button x:Name="FilmBrowse" Content="查看原始素材" Margin="0,20,0,0" Click="ShowHistory" HorizontalAlignment="Center"/>
         </StackPanel>
-        <ListBox Grid.Row="1" x:Name="Matches" AutomationProperties.Name="历史对局列表" Background="Transparent" BorderThickness="0"
-                 ScrollViewer.HorizontalScrollBarVisibility="Disabled" ScrollViewer.VerticalScrollBarVisibility="Auto"
-                 VirtualizingPanel.VirtualizationMode="Recycling" VirtualizingPanel.ScrollUnit="Pixel">
-          <ListBox.ItemContainerStyle><Style TargetType="ListBoxItem">
-            <Setter Property="Focusable" Value="False"/>
-            <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ListBoxItem">
-              <ContentPresenter/>
-            </ControlTemplate></Setter.Value></Setter>
-          </Style></ListBox.ItemContainerStyle>
-          <ListBox.ItemTemplate><DataTemplate>
-            <Button Click="OpenMatch" AutomationProperties.Name="{Binding AccessibleName}" Margin="0,0,0,8"
-                    Padding="18,12" HorizontalContentAlignment="Stretch">
-              <Button.Style><Style TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
-                <Setter Property="Background" Value="#1C1D21"/>
-                <Setter Property="BorderBrush" Value="#303136"/>
-                <Style.Triggers><DataTrigger Binding="{Binding Current}" Value="True">
-                  <Setter Property="Background" Value="#302226"/><Setter Property="BorderBrush" Value="#A74550"/>
-                </DataTrigger></Style.Triggers>
-              </Style></Button.Style>
+      </Grid>
+      <Grid Grid.Row="1" x:Name="HistoryPage" Visibility="Collapsed" Loaded="HistoryLoaded">
+        <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition/></Grid.RowDefinitions>
+        <DockPanel Height="48">
+          <ListBox x:Name="MatchFilter" SelectedIndex="0" Style="{StaticResource Kills}" ToolTip="按单回合最高击杀筛选" SelectionChanged="FilterMatches"
+                   AutomationProperties.Name="按单回合最高击杀筛选">
+            <ListBoxItem Content="全部"/><ListBoxItem Content="3K"/><ListBoxItem Content="4K"/><ListBoxItem Content="5K+"/>
+          </ListBox>
+          <ListBox x:Name="HistoryView" SelectedIndex="0" Style="{StaticResource Kills}" Width="68" Margin="8,0,0,0"
+                   AutomationProperties.Name="历史对局视图">
+            <ListBoxItem ToolTip="列表视图" AutomationProperties.Name="列表视图">
+              <Path Data="M0,1 H2 M5,1 H15 M0,6 H2 M5,6 H15 M0,11 H2 M5,11 H15" StrokeThickness="1.7"
+                    Stroke="{Binding Foreground,RelativeSource={RelativeSource AncestorType=ListBoxItem}}"/>
+            </ListBoxItem>
+            <ListBoxItem ToolTip="网格视图" AutomationProperties.Name="网格视图">
+              <Path Data="M0,0 h6 v5 h-6 Z M8,0 h6 v5 h-6 Z M0,7 h6 v5 h-6 Z M8,7 h6 v5 h-6 Z"
+                    Fill="{Binding Foreground,RelativeSource={RelativeSource AncestorType=ListBoxItem}}"/>
+            </ListBoxItem>
+          </ListBox>
+          <TextBlock x:Name="HistoryCount" VerticalAlignment="Center" Margin="12,0,8,0" Foreground="{StaticResource Muted}"/>
+          <Button x:Name="PwToggle" DockPanel.Dock="Right" Click="TogglePerfectPanel" Margin="8,0,0,0"
+                  Height="30" Padding="9,2" Background="#1B3133" BorderBrush="#284449"
+                  AutomationProperties.Name="{Binding Text,ElementName=PwTitle}">
+            <StackPanel Orientation="Horizontal">
+              <TextBlock x:Name="PwTitle" Text="连接完美" Foreground="{StaticResource Mint}"/>
+              <TextBlock x:Name="PwShort" Visibility="Collapsed" Margin="10,0,0,0" FontWeight="Normal"/>
+              <TextBlock x:Name="PwChevron" FontFamily="Segoe MDL2 Assets" Text="&#xE70D;" FontSize="11" VerticalAlignment="Center" Margin="10,0,0,0"/>
+            </StackPanel>
+          </Button>
+          <DockPanel x:Name="HistoryControls" Visibility="Collapsed" Margin="6,0,0,0">
+            <Button x:Name="HistoryToggle" DockPanel.Dock="Right" Click="ToggleHistory" FontSize="12"
+                    Height="30" MinWidth="72" Padding="8,2" Margin="10,0,0,0" Background="Transparent" BorderBrush="#383C44"/>
+            <TextBlock x:Name="HistorySummary" HorizontalAlignment="Right" VerticalAlignment="Center"
+                       FontSize="12" Foreground="{StaticResource Muted}" TextTrimming="CharacterEllipsis"
+                       ToolTipService.ShowDuration="20000"/>
+          </DockPanel>
+        </DockPanel>
+        <Border x:Name="PwPanel" Grid.Row="1" CornerRadius="7" Padding="11,7" Margin="0,0,0,8"
+                Background="#191B20" BorderThickness="1" BorderBrush="#2A2D34" Visibility="Collapsed">
+          <Border.Resources>
+            <Style x:Key="PwCommand" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+              <Setter Property="MinHeight" Value="28"/><Setter Property="Height" Value="28"/>
+              <Setter Property="Padding" Value="10,0"/><Setter Property="FontSize" Value="12"/>
+            </Style>
+            <Style x:Key="PwPeriod" TargetType="Button" BasedOn="{StaticResource VersionOption}">
+              <Setter Property="MinHeight" Value="28"/><Setter Property="Height" Value="28"/>
+              <Setter Property="Padding" Value="1,0"/><Setter Property="FontSize" Value="12"/>
+            </Style>
+            <Style x:Key="PwInfo" TargetType="TextBlock">
+              <Setter Property="FontFamily" Value="Segoe MDL2 Assets"/><Setter Property="Text" Value="&#xE946;"/>
+              <Setter Property="FontSize" Value="14"/><Setter Property="VerticalAlignment" Value="Center"/>
+              <Setter Property="Foreground" Value="{StaticResource Muted}"/><Setter Property="Cursor" Value="Help"/>
+              <Setter Property="Padding" Value="6,2"/><Setter Property="Background" Value="Transparent"/>
+              <Setter Property="ToolTipService.InitialShowDelay" Value="150"/><Setter Property="ToolTipService.ShowDuration" Value="22000"/>
+              <Style.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter Property="Foreground" Value="{StaticResource Mint}"/></Trigger></Style.Triggers>
+            </Style>
+            <Style x:Key="PwHelp" TargetType="ToolTip">
+              <Setter Property="Background" Value="#191B20"/><Setter Property="BorderBrush" Value="#424651"/>
+              <Setter Property="Foreground" Value="#F5F5F6"/><Setter Property="Padding" Value="10,7"/>
+              <Setter Property="FontFamily" Value="Segoe UI,Microsoft YaHei UI"/><Setter Property="FontSize" Value="12"/>
+            </Style>
+          </Border.Resources>
+          <StackPanel TextElement.FontSize="12">
+            <DockPanel>
+              <TextBlock DockPanel.Dock="Right" VerticalAlignment="Center" Foreground="{StaticResource Muted}"
+                         Visibility="{Binding Visibility,ElementName=PwSignIn}"
+                         Text="第三方下载 · 查询公网 IP · 本机保存授权"/>
+              <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE896;" Foreground="{StaticResource Mint}" FontSize="14" VerticalAlignment="Center" Margin="0,0,6,0"/>
+              <TextBlock Text="下载设置" FontSize="13" FontWeight="SemiBold" VerticalAlignment="Center"/>
+              <TextBlock Style="{StaticResource PwInfo}" AutomationProperties.Name="登录方式、下载范围和隐私说明">
+                <TextBlock.ToolTip>
+                  <ToolTip Style="{StaticResource PwHelp}">
+                    <TextBlock MaxWidth="340" TextWrapping="Wrap" LineHeight="19">
+                      在完美登录页选择 Steam 登录，复制成功后地址栏中的完整地址。请勿输入账号、密码或 Cookie。<LineBreak/>
+                      本机通过第三方 CS Demo Downloader 访问完美，查询公网 IP 用于下载。凭据保存在当前用户的 Windows 凭据管理器中。<LineBreak/>
+                      仅下载近三个月本人单回合 3K+ 的对局。退出游戏且负载较低时下载。静默回放尚未验证，自动录制回放已关闭。
+                    </TextBlock>
+                  </ToolTip>
+                </TextBlock.ToolTip>
+              </TextBlock>
+              <TextBlock x:Name="PwUpdated" DockPanel.Dock="Right" Foreground="{StaticResource Muted}" VerticalAlignment="Center" Margin="8,0,14,0"/>
               <Grid>
-                <Grid.ColumnDefinitions>
-                  <ColumnDefinition Width="76"/><ColumnDefinition Width="1.1*" MinWidth="175"/>
-                  <ColumnDefinition Width="2*"/><ColumnDefinition Width="118"/><ColumnDefinition Width="90"/>
-                </Grid.ColumnDefinitions>
-                <Border Background="#15161A" Width="54" Height="54" HorizontalAlignment="Left" CornerRadius="7">
-                  <TextBlock FontSize="21" FontWeight="Bold" FontStyle="Italic" VerticalAlignment="Center" HorizontalAlignment="Center"
-                             Text="{Binding Best}" Foreground="{StaticResource Mint}"/>
-                </Border>
-                <StackPanel Grid.Column="1" VerticalAlignment="Center" Margin="0,0,16,0">
-                  <TextBlock Text="{Binding Map}" FontSize="17" FontWeight="Bold" TextTrimming="CharacterEllipsis"/>
-                  <TextBlock Text="{Binding Movie.Date}" FontSize="13" Foreground="{StaticResource Muted}" FontWeight="Normal" Margin="0,4,0,0"/>
+                <TextBlock x:Name="PwState" VerticalAlignment="Center" Foreground="{StaticResource Mint}" TextTrimming="CharacterEllipsis"
+                           ToolTip="{Binding Text,RelativeSource={RelativeSource Self}}"/>
+                <TextBlock x:Name="PwError" VerticalAlignment="Center" Foreground="{StaticResource Accent}" TextTrimming="CharacterEllipsis"
+                           ToolTip="{Binding Text,RelativeSource={RelativeSource Self}}" Visibility="Collapsed" AutomationProperties.LiveSetting="Polite"/>
+              </Grid>
+            </DockPanel>
+            <DockPanel Margin="0,5,0,0">
+              <StackPanel x:Name="PwActions" DockPanel.Dock="Right" Orientation="Horizontal" Visibility="Collapsed">
+                <Button x:Name="PwSync" Style="{StaticResource PwCommand}" Click="RequestPerfectSync" Background="#203B3C"
+                        Foreground="{StaticResource Mint}" AutomationProperties.Name="手动同步">
+                  <StackPanel Orientation="Horizontal">
+                    <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE895;" VerticalAlignment="Center" Margin="0,0,5,0"/>
+                    <TextBlock Text="手动同步"/>
+                  </StackPanel>
+                </Button>
+                <Button x:Name="PwDisconnect" Style="{StaticResource PwCommand}" Content="断开授权" Click="DisconnectPerfect"
+                        Margin="6,0,0,0" ToolTip="移除本机授权，保留已下载的文件" BorderBrush="#40444E" Background="Transparent"/>
+              </StackPanel>
+              <Grid>
+                <Grid x:Name="PwSignIn">
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/><ColumnDefinition/><ColumnDefinition Width="Auto"/>
+                  </Grid.ColumnDefinitions>
+                  <Button x:Name="PwBrowser" Style="{StaticResource PwCommand}" Click="OpenPerfectLogin" Margin="0,0,6,0"
+                          ToolTip="在系统浏览器打开完美登录页，选择 Steam 登录" AutomationProperties.Name="打开完美登录页">
+                    <StackPanel Orientation="Horizontal">
+                      <TextBlock Text="完美登录"/>
+                      <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE8A7;" VerticalAlignment="Center" Margin="6,0,0,0"/>
+                    </StackPanel>
+                  </Button>
+                  <Grid Grid.Column="1" Height="28">
+                    <Border Background="#121316" BorderBrush="#393D46" BorderThickness="1" CornerRadius="5">
+                      <PasswordBox x:Name="PwAddress" Background="Transparent" BorderThickness="0" Padding="8,0"
+                                   VerticalContentAlignment="Center" Foreground="White" CaretBrush="White" MaxLength="8192"
+                                   AutomationProperties.Name="登录成功后的完整地址" PasswordChanged="PerfectAddressChanged"/>
+                    </Border>
+                    <TextBlock x:Name="PwPlaceholder" IsHitTestVisible="False" VerticalAlignment="Center" Margin="10,0"
+                               Foreground="{StaticResource Muted}" Text="粘贴 Steam 登录后的完整地址" TextTrimming="CharacterEllipsis"/>
+                  </Grid>
+                  <Button x:Name="PwConnect" Grid.Column="2" IsEnabled="False" Style="{StaticResource PwCommand}" Content="授权并同步"
+                          Click="ConnectPerfect" Margin="6,0,0,0" Background="{StaticResource Accent}"/>
+                </Grid>
+                <DockPanel VerticalAlignment="Center">
+                  <TextBlock x:Name="PwLimited" DockPanel.Dock="Right" Foreground="#F6BE72" Margin="8,0,10,0" Visibility="Collapsed"
+                             Text="可能不全" ToolTip="未能确认覆盖全部赛季和对局，结果可能不完整。"/>
+                  <TextBlock x:Name="PwNumbers" TextTrimming="CharacterEllipsis" ToolTip="{Binding Text,RelativeSource={RelativeSource Self}}"/>
+                </DockPanel>
+              </Grid>
+            </DockPanel>
+            <Border Height="1" Background="#2A2D34" Margin="0,6"/>
+            <DockPanel>
+              <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE74D;" Foreground="{StaticResource Muted}" FontSize="14" VerticalAlignment="Center" Margin="0,0,6,0"/>
+              <TextBlock Text="保留期限" VerticalAlignment="Center" FontSize="13" FontWeight="SemiBold"/>
+              <TextBlock Style="{StaticResource PwInfo}" AutomationProperties.Name="Demo 清理与未成片保护说明">
+                <TextBlock.ToolTip>
+                  <ToolTip Style="{StaticResource PwHelp}">
+                    <TextBlock MaxWidth="310" TextWrapping="Wrap" LineHeight="19">
+                      只清理本应用自动下载的完美 Demo，默认保留 3 个月。已过期的 Demo 可能无法重新下载。<LineBreak/>
+                      默认保护尚未成片的三杀及以上对局。取消勾选后，这些 Demo 也会按期清理。原始素材和集锦始终保留。
+                    </TextBlock>
+                  </ToolTip>
+                </TextBlock.ToolTip>
+              </TextBlock>
+              <Border Background="#121316" CornerRadius="5">
+                <StackPanel x:Name="PwRetentionOptions" Orientation="Horizontal">
+                  <Button Style="{StaticResource PwPeriod}" Width="64" Content="关闭清理" CommandParameter="0" Click="ChangeDemoRetention"/>
+                  <Button Style="{StaticResource PwPeriod}" Width="55" Content="3 个月" CommandParameter="3" Click="ChangeDemoRetention" ToolTip="默认保留 3 个月"/>
+                  <Button Style="{StaticResource PwPeriod}" Width="55" Content="6 个月" CommandParameter="6" Click="ChangeDemoRetention"/>
+                  <Button Style="{StaticResource PwPeriod}" Width="58" Content="12 个月" CommandParameter="12" Click="ChangeDemoRetention"/>
                 </StackPanel>
-                <StackPanel Grid.Column="2" VerticalAlignment="Center" Margin="0,0,16,0">
-                  <TextBlock Text="{Binding Summary}" TextTrimming="CharacterEllipsis"/>
-                  <TextBlock Text="{Binding Rounds}" ToolTip="{Binding Rounds}" TextTrimming="CharacterEllipsis"
-                             FontSize="13" Foreground="{StaticResource Muted}" FontWeight="Normal" Margin="0,4,0,0"/>
-                </StackPanel>
-                <StackPanel Grid.Column="3" VerticalAlignment="Center">
-                  <TextBlock Text="{Binding Length}"/>
-                  <TextBlock Text="{Binding Size}" Foreground="{StaticResource Muted}" FontSize="13" FontWeight="Normal" Margin="0,4,0,0"/>
-                </StackPanel>
-                <StackPanel Grid.Column="4" Orientation="Horizontal" VerticalAlignment="Center" HorizontalAlignment="Right">
-                  <TextBlock Text="当前" Foreground="#FF8490" Margin="0,0,14,0">
-                    <TextBlock.Style><Style TargetType="TextBlock">
+              </Border>
+              <CheckBox x:Name="PwKeepUnfinished" Content="保留未成片" ToolTip="保护尚未生成完整录像的 Demo" Click="ChangeDemoRetention"
+                        VerticalAlignment="Center" VerticalContentAlignment="Center" Margin="12,0" Foreground="#F5F5F6" Cursor="Hand"/>
+              <Grid VerticalAlignment="Center">
+                <TextBlock x:Name="PwRetentionStatus" TextAlignment="Right" TextTrimming="CharacterEllipsis" Foreground="{StaticResource Muted}">
+                  <TextBlock.Style><Style TargetType="TextBlock">
+                    <Style.Triggers><DataTrigger Binding="{Binding Visibility,ElementName=PwRetentionError}" Value="Visible">
                       <Setter Property="Visibility" Value="Collapsed"/>
-                      <Style.Triggers><DataTrigger Binding="{Binding Current}" Value="True"><Setter Property="Visibility" Value="Visible"/></DataTrigger></Style.Triggers>
-                    </Style></TextBlock.Style>
-                  </TextBlock>
-                  <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE76C;" VerticalAlignment="Center" Foreground="{StaticResource Muted}"/>
-                </StackPanel>
+                    </DataTrigger></Style.Triggers>
+                  </Style></TextBlock.Style>
+                </TextBlock>
+                <TextBlock x:Name="PwRetentionError" TextAlignment="Right" TextTrimming="CharacterEllipsis" Foreground="{StaticResource Accent}"
+                           ToolTip="{Binding Text,RelativeSource={RelativeSource Self}}" Visibility="Collapsed" AutomationProperties.LiveSetting="Polite"/>
+              </Grid>
+            </DockPanel>
+            <DockPanel Margin="0,4,0,0" TextElement.Foreground="{StaticResource Muted}">
+              <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE7BA;" VerticalAlignment="Center" Margin="1,0,6,0"/>
+              <TextBlock Text="删除后可能无法重下"/>
+              <TextBlock Text=" · "/>
+              <TextBlock x:Name="PwRetentionPolicy"/>
+            </DockPanel>
+          </StackPanel>
+        </Border>
+        <Grid Grid.Row="2" x:Name="MatchTable">
+          <Grid.RowDefinitions><RowDefinition Height="28"/><RowDefinition/></Grid.RowDefinitions>
+          <Border Background="#1B1E24" BorderBrush="{StaticResource Edge}" BorderThickness="0,1">
+            <Grid x:Name="ColumnHeaders" Margin="10,0">
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="74"/><ColumnDefinition Width="1.15*" MinWidth="110"/>
+                <ColumnDefinition Width="1.05*" MinWidth="120"/><ColumnDefinition Width="0.55*" MinWidth="56"/>
+                <ColumnDefinition Width="1.9*"/><ColumnDefinition Width=".7*" MinWidth="62"/>
+                <ColumnDefinition Width="66"/><ColumnDefinition Width="78"/>
+              </Grid.ColumnDefinitions>
+              <Grid.Resources><Style TargetType="TextBlock" BasedOn="{StaticResource TextCell}">
+                <Setter Property="FontSize" Value="12"/>
+              </Style></Grid.Resources>
+              <TextBlock Grid.Column="1" Text="地图"/>
+              <TextBlock Grid.Column="2" Text="时间"/>
+              <TextBlock Grid.Column="3" Text="最高" ToolTip="单回合最高击杀"/>
+              <TextBlock Grid.Column="4" Text="回合" ToolTip="点击回合直接播放"/>
+              <TextBlock Grid.Column="5" Text="来源"/>
+              <TextBlock Grid.Column="6" Text="时长" HorizontalAlignment="Right"/>
+              <TextBlock Grid.Column="7" Text="大小" HorizontalAlignment="Right"/>
+            </Grid>
+          </Border>
+          <ListBox Grid.Row="1" x:Name="Matches" Style="{StaticResource LibraryViewport}"
+                   ScrollViewer.ScrollChanged="AlignTable" AutomationProperties.Name="历史对局列表">
+          <ListBox.ItemTemplate><DataTemplate>
+            <Grid>
+            <Button Click="OpenMatch" AutomationProperties.Name="{Binding AccessibleName}" ToolTip="{Binding Details}" Height="48"
+                    HorizontalContentAlignment="Stretch" FontWeight="Normal" Padding="0">
+              <Button.Template><ControlTemplate TargetType="Button">
+                <Border x:Name="Row" Background="Transparent" BorderThickness="0,0,0,1" BorderBrush="#25282E">
+                  <Grid>
+                    <Border x:Name="Mark" HorizontalAlignment="Left" Width="3"/>
+                    <ContentPresenter Margin="10,0" VerticalAlignment="Center"/>
+                    <Border x:Name="Focus" BorderThickness="1" IsHitTestVisible="False"/>
+                  </Grid>
+                </Border>
+                <ControlTemplate.Triggers>
+                  <DataTrigger Binding="{Binding Current}" Value="True">
+                    <Setter TargetName="Row" Property="Background" Value="{StaticResource SelectedRow}"/>
+                    <Setter TargetName="Mark" Property="Background" Value="{StaticResource Accent}"/>
+                  </DataTrigger>
+                  <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Row" Property="Background" Value="#23262D"/></Trigger>
+                  <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="Focus" Property="BorderBrush" Value="{StaticResource Mint}"/></Trigger>
+                </ControlTemplate.Triggers>
+              </ControlTemplate></Button.Template>
+              <Grid>
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="74"/><ColumnDefinition Width="1.15*" MinWidth="110"/>
+                <ColumnDefinition Width="1.05*" MinWidth="120"/><ColumnDefinition Width="0.55*" MinWidth="56"/>
+                <ColumnDefinition Width="1.9*"/><ColumnDefinition Width=".7*" MinWidth="62"/>
+                <ColumnDefinition Width="66"/><ColumnDefinition Width="78"/>
+              </Grid.ColumnDefinitions>
+                <Grid Width="60" Height="34" HorizontalAlignment="Left" Background="#262932" ClipToBounds="True">
+                  <Path Fill="#696F7B" Data="M0,0 L10,6 0,12 Z" VerticalAlignment="Center" HorizontalAlignment="Center"/>
+                  <Image Stretch="UniformToFill" Source="{Binding Thumbnail}" RenderOptions.BitmapScalingMode="HighQuality"/>
+                  <Grid Background="#80000000">
+                    <Grid.Style><Style TargetType="Grid">
+                      <Setter Property="Visibility" Value="Collapsed"/>
+                      <Style.Triggers>
+                        <DataTrigger Binding="{Binding Current}" Value="True"><Setter Property="Visibility" Value="Visible"/></DataTrigger>
+                        <DataTrigger Binding="{Binding IsMouseOver,RelativeSource={RelativeSource AncestorType=Button}}" Value="True"><Setter Property="Visibility" Value="Visible"/></DataTrigger>
+                      </Style.Triggers>
+                    </Style></Grid.Style>
+                    <Path Fill="White" Data="M0,0 L10,6 0,12 Z" VerticalAlignment="Center" HorizontalAlignment="Center"/>
+                  </Grid>
+                </Grid>
+                <TextBlock Grid.Column="1" Style="{StaticResource TextCell}" Foreground="White" FontWeight="SemiBold" FontSize="14" Text="{Binding Map}" Margin="0,0,6,0"/>
+                <TextBlock Grid.Column="2" Style="{StaticResource TextCell}" Text="{Binding ShortDate}"/>
+                <TextBlock Grid.Column="3" Style="{StaticResource KMark}" Text="{Binding Best}"/>
+                <TextBlock Grid.Column="4" Style="{StaticResource TextCell}" Text="{Binding Fallback}"/>
+                <TextBlock Grid.Column="5" Style="{StaticResource TextCell}" Text="{Binding Platform}"/>
+                <TextBlock Grid.Column="6" Style="{StaticResource TextCell}" HorizontalAlignment="Right" Text="{Binding Length}" Foreground="#E3E6EA"/>
+                <TextBlock Grid.Column="7" Style="{StaticResource TextCell}" HorizontalAlignment="Right" Text="{Binding Size}" FontSize="12"/>
               </Grid>
             </Button>
+              <Grid Margin="10,0">
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="74"/><ColumnDefinition Width="1.15*" MinWidth="110"/>
+                <ColumnDefinition Width="1.05*" MinWidth="120"/><ColumnDefinition Width="0.55*" MinWidth="56"/>
+                <ColumnDefinition Width="1.9*"/><ColumnDefinition Width=".7*" MinWidth="62"/>
+                <ColumnDefinition Width="66"/><ColumnDefinition Width="78"/>
+              </Grid.ColumnDefinitions>
+                <StackPanel Grid.Column="4" Orientation="Horizontal" VerticalAlignment="Center" HorizontalAlignment="Left"
+                            ClipToBounds="True" Margin="-3,0,4,0">
+                <ItemsControl ItemsSource="{Binding Links}" KeyboardNavigation.TabNavigation="Once">
+                  <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate><StackPanel Orientation="Horizontal"/></ItemsPanelTemplate>
+                  </ItemsControl.ItemsPanel>
+                  <ItemsControl.ItemTemplate><DataTemplate>
+                    <Button Click="PlayRound" Background="#21242B" Foreground="#E3E6EC" FontSize="12" FontWeight="Normal"
+                            MinHeight="26" Padding="5,1" Margin="0,0,4,0" ToolTip="{Binding Hint}" AutomationProperties.Name="{Binding Hint}">
+                      <TextBlock><Run Text="{Binding Number,Mode=OneWay}"/><Run Text=" "/><Run FontWeight="SemiBold" Foreground="{StaticResource Muted}" Text="{Binding Score,Mode=OneWay}"/></TextBlock>
+                    </Button>
+                  </DataTemplate></ItemsControl.ItemTemplate>
+                </ItemsControl>
+                  <TextBlock Style="{StaticResource TextCell}" Text="{Binding More}" IsHitTestVisible="False"/>
+                </StackPanel>
+              </Grid>
+            </Grid>
           </DataTemplate></ListBox.ItemTemplate>
-        </ListBox>
-        <StackPanel Grid.Row="1" x:Name="NoMatches" Visibility="Collapsed" VerticalAlignment="Center" HorizontalAlignment="Center">
-          <TextBlock Text="还没有本地集锦" FontWeight="Bold" FontSize="19" HorizontalAlignment="Center"/>
-          <TextBlock Text="同一回合完成三杀或以上，局末就能在这里回看。" Foreground="{StaticResource Muted}" Margin="0,10,0,0"/>
+          </ListBox>
+        </Grid>
+        <ListBox x:Name="HistoryCards" Grid.Row="2" Style="{StaticResource CardStream}" Tag="3"
+                 Visibility="Collapsed" AutomationProperties.Name="历史对局网格"/>
+        <StackPanel Grid.Row="2" x:Name="NoMatches" Visibility="Collapsed" VerticalAlignment="Center" HorizontalAlignment="Center">
+          <TextBlock x:Name="EmptyMatches" Text="暂无素材" FontWeight="Bold" FontSize="19" HorizontalAlignment="Center"/>
+          <TextBlock x:Name="EmptyMatchHint" Text="单回合 3K 以上自动保存" Foreground="{StaticResource Muted}" Margin="0,10,0,0"/>
         </StackPanel>
       </Grid>
     </Grid>
     <Grid x:Name="Shade" Visibility="Collapsed" Background="#99000000">
-      <Border Width="370" HorizontalAlignment="Center" VerticalAlignment="Center" CornerRadius="12" Background="#212227" Padding="24" BorderThickness="1" BorderBrush="#383940">
+      <Border Width="320" HorizontalAlignment="Center" VerticalAlignment="Center" CornerRadius="8" Background="#1C1E24" Padding="16" BorderThickness="1" BorderBrush="#383940">
         <StackPanel>
-          <DockPanel Margin="0,0,0,20"><Button DockPanel.Dock="Right" Style="{StaticResource Glyph}" Content="&#xE711;" ToolTip="关闭" Click="Dismiss"/>
-            <TextBlock x:Name="DialogTitle" FontSize="19" FontWeight="Bold" VerticalAlignment="Center"/></DockPanel>
+          <DockPanel Margin="0,0,0,10"><Button DockPanel.Dock="Right" Style="{StaticResource Glyph}" Content="&#xE711;" ToolTip="关闭" Click="Dismiss"/>
+            <TextBlock x:Name="DialogTitle" FontSize="16" FontWeight="Bold" VerticalAlignment="Center"/></DockPanel>
           <StackPanel x:Name="Sharing">
-            <ComboBox x:Name="Scope" Margin="0,0,0,16" AutomationProperties.Name="分享范围"/>
-            <Button Content="复制视频文件" Margin="0,0,0,8" Click="CopyMovie" Background="#F64658"/>
-            <Button Content="Windows 分享" Margin="0,0,0,8" Click="SystemShare"/>
+            <ComboBox x:Name="Scope" Margin="0,0,0,10" AutomationProperties.Name="分享范围"/>
+            <Button Content="复制视频" ToolTip="可直接粘贴到聊天窗口，单回合会先导出片段" Margin="0,0,0,8" Click="CopyMovie" Background="#F64658"/>
+            <Button Content="Windows 分享" ToolTip="单回合会先导出片段" Margin="0,0,0,8" Click="SystemShare"/>
             <Button Content="复制本地路径" Click="CopyPath"/>
-            <TextBlock TextWrapping="Wrap" Foreground="{StaticResource Muted}" Margin="0,15,0,0" Text="可将视频文件粘贴到聊天窗口。分享单回合会先在本机导出片段。"/>
           </StackPanel>
           <StackPanel x:Name="Options">
-            <TextBlock Text="自动打开播放器" Margin="0,0,0,9"/>
+            <TextBlock Text="自动打开" Margin="0,0,0,9"/>
             <ComboBox x:Name="Mode" AutomationProperties.Name="自动打开播放器">
               <ComboBoxItem>每局结束后</ComboBoxItem><ComboBoxItem>仅在生成集锦后</ComboBoxItem><ComboBoxItem>仅手动打开</ComboBoxItem>
             </ComboBox>
-            <TextBlock TextWrapping="Wrap" Foreground="{StaticResource Muted}" Margin="0,15,0,0" Text="只保存同一回合三杀及以上的片段。进入下一局时，播放器会自动退出。"/>
           </StackPanel>
         </StackPanel>
       </Border>
     </Grid>
-    <Border x:Name="Toast" Background="#F33B3E47" CornerRadius="6" Padding="18,10" Margin="20,0,20,120" Visibility="Collapsed" HorizontalAlignment="Center" VerticalAlignment="Bottom" IsHitTestVisible="False">
+    <Border x:Name="Toast" Background="#F33B3E47" CornerRadius="4" Padding="18,10" Margin="20,0,20,120" Visibility="Collapsed" HorizontalAlignment="Center" VerticalAlignment="Bottom" IsHitTestVisible="False">
       <TextBlock x:Name="Note" TextWrapping="Wrap"/>
     </Border>
   </Grid>

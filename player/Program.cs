@@ -43,16 +43,18 @@ internal static class Program
                 Root = Path.Combine(AppContext.BaseDirectory, "fixture");
             }
             bool check = sample || args is ["--verify"];
+            bool background = args is ["--background"];
             bool automatic = args.SequenceEqual(new[] { "--after-match" });
-            if (check && Process.GetProcessesByName("cs2").Length != 0) return 4;
+            if ((check || background) && Process.GetProcessesByName("cs2").Length != 0) return 4;
             using var playing = new EventWaitHandle(false, EventResetMode.ManualReset, @"Local\CsHighlights.InMatch");
-            if (automatic && playing.WaitOne(0)) return 0;
+            if ((automatic || background) && playing.WaitOne(0)) return 0;
             using var wakeAuto = new EventWaitHandle(false, EventResetMode.AutoReset, Auto);
             using var wakeManual = new EventWaitHandle(false, EventResetMode.AutoReset, Manual);
             using var single = new Mutex(false, check ? @"Local\CsHighlights.Verify" : @"Local\CsHighlights.Player", out bool unique);
             if (!unique)
             {
                 if (check) return 5;
+                if (background) return 0; // Never signal a manual activation to an existing instance.
                 (automatic ? wakeAuto : wakeManual).Set();
                 return 0;
             }
@@ -64,7 +66,12 @@ internal static class Program
                 app.Shutdown(1);
             };
             var window = new PlayerWindow(automatic, check, sample, playing, wakeAuto, wakeManual);
-            if (automatic && playing.WaitOne(0)) return 0;
+            if (background)
+            {
+                window.ShowActivated = false;
+                window.WindowState = WindowState.Minimized;
+            }
+            if ((automatic || background) && playing.WaitOne(0)) return 0;
             if (app.Run(window) != 0) return 1;
             return check && !window.Verified ? 6 : 0;
         }

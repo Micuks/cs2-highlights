@@ -1,0 +1,2490 @@
+{
+ "version": 1,
+ "players": [
+  {
+   "name": "donk",
+   "teams": [
+    "Team Spirit"
+   ]
+  },
+  {
+   "name": "ZywOo",
+   "teams": [
+    "Team Vitality"
+   ]
+  },
+  {
+   "name": "m0NESY",
+   "teams": [
+    "FLC",
+    "Team Falcons"
+   ]
+  },
+  {
+   "name": "NiKo",
+   "teams": [
+    "FLC",
+    "Team Falcons"
+   ]
+  },
+  {
+   "name": "ropz",
+   "teams": [
+    "Team Vitality"
+   ]
+  },
+  {
+   "name": "sh1ro",
+   "teams": [
+    "Team Spirit"
+   ]
+  },
+  {
+   "name": "s1mple",
+   "teams": [
+    "BC Game Esports",
+    "BCG"
+   ]
+  },
+  {
+   "name": "XANTARES",
+   "teams": [
+    "AURORA",
+    "Aurora Gaming"
+   ]
+  },
+  {
+   "name": "b1t",
+   "teams": [
+    "Natus Vincere"
+   ]
+  },
+  {
+   "name": "kyousuke",
+   "teams": [
+    "FLC",
+    "Team Falcons"
+   ]
+  },
+  {
+   "name": "flameZ",
+   "teams": [
+    "Team Vitality"
+   ]
+  },
+  {
+   "name": "w0nderful",
+   "teams": [
+    "Natus Vincere"
+   ]
+  }
+ ],
+ "maps": [
+  {
+   "id": "2392598",
+   "map": "de_dust2",
+   "event": "Digital Crusade DraculaN Season 6",
+   "month": "2026-03",
+   "score": [
+    5,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-185d0746/2392598/aurora-vs-infinite-m2-dust2.dem",
+   "size": 417588127,
+   "sha256": "ef9b865b74fb7817a36aa9c82f975cd7d036d428f0c1d99bb62c54347abfb1be"
+  },
+  {
+   "id": "2392598",
+   "map": "de_nuke",
+   "event": "Digital Crusade DraculaN Season 6",
+   "month": "2026-03",
+   "score": [
+    10,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-185d0746/2392598/aurora-vs-infinite-m1-nuke.dem",
+   "size": 580930006,
+   "sha256": "5eb10bbdd2c6480ba0c75749a8302330d49de92b2c4a4e48a327f252aed27a87"
+  },
+  {
+   "id": "2392606",
+   "map": "de_dust2",
+   "event": "Digital Crusade DraculaN Season 6",
+   "month": "2026-03",
+   "score": [
+    4,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-902420d9/2392606/aurora-vs-sashi-m2-dust2.dem",
+   "size": 344441521,
+   "sha256": "63e53a53580624f0066bd188c98e8347734f02728bdde8b156731630edac18c1"
+  },
+  {
+   "id": "2392606",
+   "map": "de_overpass",
+   "event": "Digital Crusade DraculaN Season 6",
+   "month": "2026-03",
+   "score": [
+    7,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-902420d9/2392606/aurora-vs-sashi-m1-overpass.dem",
+   "size": 491360076,
+   "sha256": "cf062bc6236658d031fbd30470865d0210ef5df1078be0327b75df1fa08d5e66"
+  },
+  {
+   "id": "2392614",
+   "map": "de_anubis",
+   "event": "Digital Crusade DraculaN Season 6",
+   "month": "2026-03",
+   "score": [
+    10,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-fc568125/2392614/m80-vs-aurora-m2-anubis.dem",
+   "size": 550934589,
+   "sha256": "597f6f6a1bdaffcc722853842050961655893e9b6021eb0d5f6bc531c15be363"
+  },
+  {
+   "id": "2392614",
+   "map": "de_inferno",
+   "event": "Digital Crusade DraculaN Season 6",
+   "month": "2026-03",
+   "score": [
+    3,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-fc568125/2392614/m80-vs-aurora-m1-inferno.dem",
+   "size": 396930762,
+   "sha256": "029b63e9b595ce00dee1f261611f32230e8b70ac67bb6dac671f53073e487a57"
+  },
+  {
+   "id": "2392614",
+   "map": "de_overpass",
+   "event": "Digital Crusade DraculaN Season 6",
+   "month": "2026-03",
+   "score": [
+    11,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-fc568125/2392614/m80-vs-aurora-m3-overpass.dem",
+   "size": 587574221,
+   "sha256": "8f86f2e7b13898003be5c6f9f545d40e40a8b6dadffba5b004e0ba376949f62a"
+  },
+  {
+   "id": "2392618",
+   "map": "de_anubis",
+   "event": "Digital Crusade DraculaN Season 6",
+   "month": "2026-04",
+   "score": [
+    9,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-347872a0/2392618/aurora-vs-alliance-m2-anubis.dem",
+   "size": 499596593,
+   "sha256": "3fa8ba862849f98994c0953c8f45c6a3ccb3c655be1ca729ae68a6332a65aaf4"
+  },
+  {
+   "id": "2392618",
+   "map": "de_inferno",
+   "event": "Digital Crusade DraculaN Season 6",
+   "month": "2026-04",
+   "score": [
+    2,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-347872a0/2392618/aurora-vs-alliance-m1-inferno.dem",
+   "size": 378279849,
+   "sha256": "cf07f1d565fa855bb27534c6467fec384dd876508d1009316dcba2d6b97cec42"
+  },
+  {
+   "id": "2392618",
+   "map": "de_overpass",
+   "event": "Digital Crusade DraculaN Season 6",
+   "month": "2026-04",
+   "score": [
+    11,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-347872a0/2392618/aurora-vs-alliance-m3-overpass.dem",
+   "size": 596161013,
+   "sha256": "0de5a934dbf39571ac3f253223ea506da44c019f38fc153f5c543b6f1f5604e4"
+  },
+  {
+   "id": "2393007",
+   "map": "de_ancient",
+   "event": "PGL Bucharest 2026",
+   "month": "2026-04",
+   "score": [
+    11,
+    13
+   ],
+   "players": [
+    "s1mple"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-34a48180/2393007/the-mongolz-vs-bcgame-m2-ancient.dem",
+   "size": 594209377,
+   "sha256": "5ee641a4b37f91f4e2fa44bcb821e9ba214bef30d4202a7202e242e0de8ab883"
+  },
+  {
+   "id": "2393007",
+   "map": "de_dust2",
+   "event": "PGL Bucharest 2026",
+   "month": "2026-04",
+   "score": [
+    3,
+    13
+   ],
+   "players": [
+    "s1mple"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-34a48180/2393007/the-mongolz-vs-bcgame-m1-dust2.dem",
+   "size": 415958498,
+   "sha256": "8a7d3f6258e559e62d278336fc8635f7973e50218dbe2ede8ebd91a224c8f4e8"
+  },
+  {
+   "id": "2393014",
+   "map": "de_ancient",
+   "event": "PGL Bucharest 2026",
+   "month": "2026-04",
+   "score": [
+    11,
+    13
+   ],
+   "players": [
+    "s1mple"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-1658a764/2393014/bc-game-vs-mibr-m1-ancient.dem",
+   "size": 636853032,
+   "sha256": "079bbf9b6d2a3fb2cbaf287bd6849696b71bea4157f166e1d57221c12d392b22"
+  },
+  {
+   "id": "2393014",
+   "map": "de_anubis",
+   "event": "PGL Bucharest 2026",
+   "month": "2026-04",
+   "score": [
+    10,
+    13
+   ],
+   "players": [
+    "s1mple"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-1658a764/2393014/bc-game-vs-mibr-m3-anubis.dem",
+   "size": 584233638,
+   "sha256": "5bdea3d97260c3cb1483fc637600cd38f59e1454d5bf43fe069d921568b45fcc"
+  },
+  {
+   "id": "2393014",
+   "map": "de_overpass",
+   "event": "PGL Bucharest 2026",
+   "month": "2026-04",
+   "score": [
+    11,
+    13
+   ],
+   "players": [
+    "s1mple"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-1658a764/2393014/bc-game-vs-mibr-m2-overpass.dem",
+   "size": 631945554,
+   "sha256": "09715e10f6095b31ae4faf8967c51d7aaed148a128a806ccc501d86b0a1c8b62"
+  },
+  {
+   "id": "2393026",
+   "map": "de_dust2",
+   "event": "PGL Bucharest 2026",
+   "month": "2026-04",
+   "score": [
+    10,
+    13
+   ],
+   "players": [
+    "s1mple"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-644b975c/2393026/bc-game-vs-voca-m1-dust2.dem",
+   "size": 565530829,
+   "sha256": "0d1f304c257bbff508a11de955570d8671c9d82a701a785651bb62bc8c5eacaa"
+  },
+  {
+   "id": "2393026",
+   "map": "de_nuke",
+   "event": "PGL Bucharest 2026",
+   "month": "2026-04",
+   "score": [
+    4,
+    13
+   ],
+   "players": [
+    "s1mple"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-644b975c/2393026/bc-game-vs-voca-m3-nuke.dem",
+   "size": 400937452,
+   "sha256": "5a7a5134433420a446bcb7d6958df19eb7aa3915c783f29616b932a8b7c88e8d"
+  },
+  {
+   "id": "2393026",
+   "map": "de_overpass",
+   "event": "PGL Bucharest 2026",
+   "month": "2026-04",
+   "score": [
+    9,
+    13
+   ],
+   "players": [
+    "s1mple"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-644b975c/2393026/bc-game-vs-voca-m2-overpass.dem",
+   "size": 539122319,
+   "sha256": "b5e3bdd8bd3047fd1336acf04009d6aa113183e80834b6a39869c920ebe12270"
+  },
+  {
+   "id": "2393081",
+   "map": "de_nuke",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    4,
+    13
+   ],
+   "players": [
+    "ZywOo",
+    "ropz",
+    "flameZ"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-10892ed9/2393081/vitality-vs-red-canids-m1-nuke.dem",
+   "size": 431967187,
+   "sha256": "552c87d8a6cba57c6f8f86c680aae67fda38131856712df8449b296de1085d14"
+  },
+  {
+   "id": "2393081",
+   "map": "de_overpass",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    6,
+    13
+   ],
+   "players": [
+    "ZywOo",
+    "ropz",
+    "flameZ"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-10892ed9/2393081/vitality-vs-red-canids-m2-overpass.dem",
+   "size": 481650716,
+   "sha256": "ba88a133e9297e3d577ac5003cf0c0d179084e9821d2a3d36be9ff020a302922"
+  },
+  {
+   "id": "2393083",
+   "map": "de_dust2",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    11,
+    13
+   ],
+   "players": [
+    "donk",
+    "sh1ro"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-1574a6a2/2393083/spirit-vs-liquid-m2-dust2.dem",
+   "size": 571873796,
+   "sha256": "e15ae1178c507426b26b1c0a87d069a9d2b25aee6ed411db8c245814d7b097c9"
+  },
+  {
+   "id": "2393084",
+   "map": "de_ancient",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    1,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-1574a6a2/2393084/3dmax-vs-falcons-m2-ancient.dem",
+   "size": 321584788,
+   "sha256": "59a7b7145da41a0c86f60bb59cb6c033790a76595cae26ef642c9a9db815cd96"
+  },
+  {
+   "id": "2393084",
+   "map": "de_inferno",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    10,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-1574a6a2/2393084/3dmax-vs-falcons-m1-inferno.dem",
+   "size": 726042363,
+   "sha256": "08cc48e33d057f4ae8ec480a43199a1a12a7e1af4482e66221aef98f2dc90c4a"
+  },
+  {
+   "id": "2393086",
+   "map": "de_ancient",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    0,
+    13
+   ],
+   "players": [
+    "b1t",
+    "w0nderful"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-1574a6a2/2393086/b8-vs-natus-vincere-m1-ancient.dem",
+   "size": 271166891,
+   "sha256": "0fdfe0b35c8849d06258f2e56200b5d1892743068052038c3d06bcafcfc6cc44"
+  },
+  {
+   "id": "2393086",
+   "map": "de_inferno",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    4,
+    13
+   ],
+   "players": [
+    "b1t",
+    "w0nderful"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-1574a6a2/2393086/b8-vs-natus-vincere-m2-inferno.dem",
+   "size": 478311023,
+   "sha256": "92989b95ba908b0e06d5fb631f791170a22ca774c8ebf3aa9718e4cf73cd5d9a"
+  },
+  {
+   "id": "2393087",
+   "map": "de_dust2",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    13,
+    16
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-1574a6a2/2393087/aurora-vs-hotu-m2-dust2.dem",
+   "size": 740875810,
+   "sha256": "bb9c80f991e7282ce365bfd266969ff3c2a75f1d703897017b8d4eeb70fce81e"
+  },
+  {
+   "id": "2393087",
+   "map": "de_mirage",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    4,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-1574a6a2/2393087/aurora-vs-hotu-m1-mirage.dem",
+   "size": 364296972,
+   "sha256": "e373a910e73d471e58ca6a7568923fa1586e8b150172d09d21332eb48c9756b2"
+  },
+  {
+   "id": "2393224",
+   "map": "de_inferno",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    13,
+    16
+   ],
+   "players": [
+    "ZywOo",
+    "ropz",
+    "flameZ"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-17bc5760/2393224/vitality-vs-g2-m2-inferno.dem",
+   "size": 759524294,
+   "sha256": "400653830b68230f4bdab6f48d517993a3abf666b4a3e4c7046e590f3af06d13"
+  },
+  {
+   "id": "2393226",
+   "map": "de_anubis",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    4,
+    13
+   ],
+   "players": [
+    "donk",
+    "m0NESY",
+    "NiKo",
+    "sh1ro",
+    "kyousuke"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-17bc5760/2393226/spirit-vs-falcons-m1-anubis.dem",
+   "size": 412669965,
+   "sha256": "a2147bea4eb8c1b96bad89741c6b16790072942169625cfc234a33c5ea717983"
+  },
+  {
+   "id": "2393226",
+   "map": "de_mirage",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    5,
+    13
+   ],
+   "players": [
+    "donk",
+    "m0NESY",
+    "NiKo",
+    "sh1ro",
+    "kyousuke"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-17bc5760/2393226/spirit-vs-falcons-m2-mirage.dem",
+   "size": 396499473,
+   "sha256": "71929eee06347f82bc0ae760216485e4ce206ab72d27c72e0d1f4a876eed7852"
+  },
+  {
+   "id": "2393228",
+   "map": "de_dust2",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    4,
+    13
+   ],
+   "players": [
+    "b1t",
+    "w0nderful"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-17bc5760/2393228/natus-vincere-vs-furia-m2-dust2.dem",
+   "size": 416945869,
+   "sha256": "bc517609cf2e20861613bfe1cedb1e7ecfda12b744f2f6a22b08f91c8334cf3d"
+  },
+  {
+   "id": "2393228",
+   "map": "de_mirage",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    3,
+    13
+   ],
+   "players": [
+    "b1t",
+    "w0nderful"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-17bc5760/2393228/natus-vincere-vs-furia-m1-mirage.dem",
+   "size": 364333863,
+   "sha256": "1bfb43118089c78331bd7b517e849fe12941a0ce9f1619b34b7b1c91c47dfa6d"
+  },
+  {
+   "id": "2393228",
+   "map": "de_nuke",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    13,
+    16
+   ],
+   "players": [
+    "b1t",
+    "w0nderful"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-17bc5760/2393228/natus-vincere-vs-furia-m3-nuke.dem",
+   "size": 712216851,
+   "sha256": "87356d11bdeb8616cf13b148e8f3db69554383440bc29ca4826be4522fbb91d6"
+  },
+  {
+   "id": "2393230",
+   "map": "de_dust2",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    4,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-54251ae7/2393230/mouz-vs-aurora-m1-dust2.dem",
+   "size": 422010741,
+   "sha256": "42faaabf430bc2f48c07bc4f5a2b3ff0d11a86fd976750005f741c492e28ea65"
+  },
+  {
+   "id": "2393230",
+   "map": "de_mirage",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    8,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-54251ae7/2393230/mouz-vs-aurora-m2-mirage.dem",
+   "size": 489370641,
+   "sha256": "ae3591f4c56d2f78d82d88aa4920409fc936277785097163029ea303354adfc6"
+  },
+  {
+   "id": "2393232",
+   "map": "de_ancient",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    8,
+    13
+   ],
+   "players": [
+    "donk",
+    "sh1ro"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-5457b143/2393232/red-canids-vs-spirit-m2-ancient.dem",
+   "size": 462388976,
+   "sha256": "10e1665b9fce7ccb93bee8b742ea285aa50a729795007d254a6de6fed9ad6e25"
+  },
+  {
+   "id": "2393232",
+   "map": "de_mirage",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    8,
+    13
+   ],
+   "players": [
+    "donk",
+    "sh1ro"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-5457b143/2393232/red-canids-vs-spirit-m1-mirage.dem",
+   "size": 562251722,
+   "sha256": "2b93aab77fedfd7f3b70a70c08d107af05f0e9fccb23d41dd2ee45d591aee22b"
+  },
+  {
+   "id": "2393232",
+   "map": "de_overpass",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    2,
+    13
+   ],
+   "players": [
+    "donk",
+    "sh1ro"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-5457b143/2393232/red-canids-vs-spirit-m3-overpass.dem",
+   "size": 384625120,
+   "sha256": "2f5cd23889996740d72adf1b42c7f46d641d259386555e2cb9b7f62cacce4a54"
+  },
+  {
+   "id": "2393234",
+   "map": "de_mirage",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    7,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-5457b143/2393234/b8-vs-aurora-m1-mirage.dem",
+   "size": 471491066,
+   "sha256": "83276b829bd0dc52d36e0ba4beb056b5e23e44161f60384fbf82f191bbb51644"
+  },
+  {
+   "id": "2393234",
+   "map": "de_overpass",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    6,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-5457b143/2393234/b8-vs-aurora-m2-overpass.dem",
+   "size": 445533080,
+   "sha256": "933951d20110a4d5b7691995a2944543d4fec86b4b080ce371a3d89aa1006821"
+  },
+  {
+   "id": "2393235",
+   "map": "de_ancient",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    9,
+    13
+   ],
+   "players": [
+    "b1t",
+    "w0nderful"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-5457b143/2393235/natus-vincere-vs-hotu-m2-ancient.dem",
+   "size": 481636483,
+   "sha256": "29d061a30ce72770266a2957c281c3eeb157f45a8aa9b84f48a6deb4010fdc6e"
+  },
+  {
+   "id": "2393235",
+   "map": "de_dust2",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    7,
+    13
+   ],
+   "players": [
+    "b1t",
+    "w0nderful"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-5457b143/2393235/natus-vincere-vs-hotu-m1-dust2.dem",
+   "size": 486143549,
+   "sha256": "9483594c8bf0139ab3d35ad143d5df7f1bca921114f7b52bfd22541023548e56"
+  },
+  {
+   "id": "2393236",
+   "map": "de_dust2",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    6,
+    13
+   ],
+   "players": [
+    "ZywOo",
+    "m0NESY",
+    "NiKo",
+    "ropz",
+    "kyousuke",
+    "flameZ"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-5457b143/2393236/vitality-vs-falcons-m2-dust2.dem",
+   "size": 444930504,
+   "sha256": "8a353693ad79a7d49cf0e0c7946081fbec9a2092d0896e21c05f166c6fc16c20"
+  },
+  {
+   "id": "2393236",
+   "map": "de_mirage",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    10,
+    13
+   ],
+   "players": [
+    "ZywOo",
+    "m0NESY",
+    "NiKo",
+    "ropz",
+    "kyousuke",
+    "flameZ"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-5457b143/2393236/vitality-vs-falcons-m1-mirage.dem",
+   "size": 504107083,
+   "sha256": "48b723bfccb58e469a2d5cb7940fe6d6fb1125e3d59f7bf182f15e3d47940388"
+  },
+  {
+   "id": "2393236",
+   "map": "de_nuke",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    14,
+    16
+   ],
+   "players": [
+    "ZywOo",
+    "m0NESY",
+    "NiKo",
+    "ropz",
+    "kyousuke",
+    "flameZ"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-5457b143/2393236/vitality-vs-falcons-m3-nuke.dem",
+   "size": 715751206,
+   "sha256": "d292d737619d89afcdb6228afe6901bf14a1cdd2114411f42574a30af8c2fad5"
+  },
+  {
+   "id": "2393237",
+   "map": "de_dust2",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    11,
+    13
+   ],
+   "players": [
+    "donk",
+    "sh1ro"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-5457b143/2393237/g2-vs-spirit-m2-dust2.dem",
+   "size": 595496349,
+   "sha256": "c64fb4dc6a83eafb0b73585ae44fd195c1695a62ff0ff6e50ed944c6ce7e7e15"
+  },
+  {
+   "id": "2393237",
+   "map": "de_mirage",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    7,
+    13
+   ],
+   "players": [
+    "donk",
+    "sh1ro"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-5457b143/2393237/g2-vs-spirit-m1-mirage.dem",
+   "size": 458987520,
+   "sha256": "c4c177360014ece917df19f7e3543d29ed510e575ec97e71bdfd6f3245f4c096"
+  },
+  {
+   "id": "2393239",
+   "map": "de_dust2",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    4,
+    13
+   ],
+   "players": [
+    "XANTARES",
+    "b1t",
+    "w0nderful"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-5457b143/2393239/natus-vincere-vs-aurora-m3-dust2.dem",
+   "size": 388242234,
+   "sha256": "d87524a1f12e28628f4eecd7503d73379ac1a04f7f9d0a11e8ee48bf3317bf84"
+  },
+  {
+   "id": "2393239",
+   "map": "de_inferno",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    4,
+    13
+   ],
+   "players": [
+    "XANTARES",
+    "b1t",
+    "w0nderful"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-5457b143/2393239/natus-vincere-vs-aurora-m1-inferno.dem",
+   "size": 467331660,
+   "sha256": "f871d61ee4aa53bb5cd452e742428b7598cf76018a7743cf61b62cb3f948f23a"
+  },
+  {
+   "id": "2393239",
+   "map": "de_mirage",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    11,
+    13
+   ],
+   "players": [
+    "XANTARES",
+    "b1t",
+    "w0nderful"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-5457b143/2393239/natus-vincere-vs-aurora-m2-mirage.dem",
+   "size": 543254349,
+   "sha256": "c7e637b64762223570025b224f3e2e4266c2fd54f72ac7099be652700ec79dfb"
+  },
+  {
+   "id": "2393240",
+   "map": "de_dust2",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    5,
+    13
+   ],
+   "players": [
+    "donk",
+    "sh1ro"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-6ac92abd/2393240/spirit-vs-mouz-m1-dust2.dem",
+   "size": 452712735,
+   "sha256": "7546012e7912c13ef9e6d0725e2a40bcc0a1ded9e9fbfee43ec786e511069093"
+  },
+  {
+   "id": "2393240",
+   "map": "de_mirage",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    8,
+    13
+   ],
+   "players": [
+    "donk",
+    "sh1ro"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-6ac92abd/2393240/spirit-vs-mouz-m2-mirage.dem",
+   "size": 485468181,
+   "sha256": "7e37b7b21bda9371770f6c2d14c7bbf4410122789a9aa35f7d29674aaf3d7b44"
+  },
+  {
+   "id": "2393241",
+   "map": "de_dust2",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    6,
+    13
+   ],
+   "players": [
+    "ZywOo",
+    "ropz",
+    "b1t",
+    "flameZ",
+    "w0nderful"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-ac4f6840/2393241/vitality-vs-natus-vincere-m2-dust2.dem",
+   "size": 445146846,
+   "sha256": "a881a426fd39fbd99cb3a43ddbbcfcb94f7607820a831348b8e45b132f0a13b6"
+  },
+  {
+   "id": "2393242",
+   "map": "de_dust2",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    7,
+    13
+   ],
+   "players": [
+    "donk",
+    "m0NESY",
+    "NiKo",
+    "sh1ro",
+    "kyousuke"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-e407f24a/2393242/falcons-vs-spirit-m1-dust2.dem",
+   "size": 469277594,
+   "sha256": "2bd0f69fed958566bb706bcf6b4444891d05d77b7887578fbe0faf6f1288d737"
+  },
+  {
+   "id": "2393242",
+   "map": "de_mirage",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    4,
+    13
+   ],
+   "players": [
+    "donk",
+    "m0NESY",
+    "NiKo",
+    "sh1ro",
+    "kyousuke"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-e407f24a/2393242/falcons-vs-spirit-m2-mirage.dem",
+   "size": 403194394,
+   "sha256": "ac1e6e2db058801158bcac922552811d15b88eb9cdcf183e2ce74e2b3e2e5b14"
+  },
+  {
+   "id": "2393243",
+   "map": "de_ancient",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    10,
+    13
+   ],
+   "players": [
+    "ZywOo",
+    "ropz",
+    "flameZ"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-e407f24a/2393243/furia-vs-vitality-m2-ancient.dem",
+   "size": 511363016,
+   "sha256": "a423d8fa9bcd7724118cccdde81bc99dac9b0de37ec3692822bc4427d638a2ae"
+  },
+  {
+   "id": "2393244",
+   "map": "de_dust2",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    11,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-6f388a63/2393244/falcons-vs-furia-m1-dust2.dem",
+   "size": 589741438,
+   "sha256": "322f98be86e07d52ad9735f4ff26c491ab816a5d1beee0290b44fc37df9745cb"
+  },
+  {
+   "id": "2393244",
+   "map": "de_mirage",
+   "event": "IEM Rio 2026",
+   "month": "2026-04",
+   "score": [
+    11,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "blanchon/opencs2_dataset_demo",
+   "path": "demos/shard-europe-6f388a63/2393244/falcons-vs-furia-m2-mirage.dem",
+   "size": 562248182,
+   "sha256": "da6e9103c69e54aa2760ab1524a330ca7cee7d12490fe299500cbf60b30c5e4a"
+  },
+  {
+   "id": "2394201",
+   "map": "de_dust2",
+   "event": "CS Asia Championships 2026",
+   "month": "2026-05",
+   "score": [
+    11,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "s1mple",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "cac2026/2394201-falcons-vs-bcgame/falcons-vs-bc-game-dust2.dem",
+   "size": 525321339,
+   "sha256": "99a9333745420e0c6c0a3b71991828f190fdf4ab8db05013329a8b0cec26d117"
+  },
+  {
+   "id": "2394208",
+   "map": "de_ancient",
+   "event": "CS Asia Championships 2026",
+   "month": "2026-05",
+   "score": [
+    11,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "cac2026/2394208-falcons-vs-m80/falcons-vs-m80-m2-ancient.dem",
+   "size": 443764621,
+   "sha256": "85f068b26db1cfe5e553e5a46abe455898d58e57ea5117452f71b32f83e46656"
+  },
+  {
+   "id": "2394208",
+   "map": "de_inferno",
+   "event": "CS Asia Championships 2026",
+   "month": "2026-05",
+   "score": [
+    15,
+    19
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "cac2026/2394208-falcons-vs-m80/falcons-vs-m80-m1-inferno.dem",
+   "size": 778948017,
+   "sha256": "c816a8b963fd394f57b4bb1a0cdb7bae9e395dd4182307089f1c1c178ba84a91"
+  },
+  {
+   "id": "2394212",
+   "map": "de_anubis",
+   "event": "CS Asia Championships 2026",
+   "month": "2026-05",
+   "score": [
+    4,
+    13
+   ],
+   "players": [
+    "s1mple"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "cac2026/2394212-bcgame-vs-pain/bc-game-vs-pain-m2-anubis.dem",
+   "size": 349664753,
+   "sha256": "9890b97609367f4fd8d0fbece0417ca67acb5d529aee92785cda1790302b606f"
+  },
+  {
+   "id": "2394212",
+   "map": "de_dust2",
+   "event": "CS Asia Championships 2026",
+   "month": "2026-05",
+   "score": [
+    8,
+    13
+   ],
+   "players": [
+    "s1mple"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "cac2026/2394212-bcgame-vs-pain/bc-game-vs-pain-m1-dust2.dem",
+   "size": 561836348,
+   "sha256": "0644729dd4a3af3d45b60ecbc3889245967fc95e53b839944881014e7402766c"
+  },
+  {
+   "id": "2394219",
+   "map": "de_ancient",
+   "event": "CS Asia Championships 2026",
+   "month": "2026-05",
+   "score": [
+    9,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "cac2026/2394219-falcons-vs-legacy/falcons-vs-legacy-m2-ancient.dem",
+   "size": 379043637,
+   "sha256": "2d8cd8fe709e95c044f334faf11503d0b701413286e59a584e4ef1f41ba65394"
+  },
+  {
+   "id": "2394219",
+   "map": "de_dust2",
+   "event": "CS Asia Championships 2026",
+   "month": "2026-05",
+   "score": [
+    7,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "cac2026/2394219-falcons-vs-legacy/falcons-vs-legacy-m1-dust2.dem",
+   "size": 397655183,
+   "sha256": "9b7647561e80240c2aa5226efeb9227ee883c7ab61ccacbf8450328ef28f6653"
+  },
+  {
+   "id": "2394225",
+   "map": "de_dust2",
+   "event": "CS Asia Championships 2026",
+   "month": "2026-05",
+   "score": [
+    7,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "cac2026/2394225-falcons-vs-mouz/falcons-vs-mouz-m2-dust2.dem",
+   "size": 431349674,
+   "sha256": "8908bfa6c5066544b1ad93ea46445a9e3d0e5b555ef5158da819f27f4d9e755c"
+  },
+  {
+   "id": "2394225",
+   "map": "de_mirage",
+   "event": "CS Asia Championships 2026",
+   "month": "2026-05",
+   "score": [
+    7,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "cac2026/2394225-falcons-vs-mouz/falcons-vs-mouz-m1-mirage.dem",
+   "size": 403996566,
+   "sha256": "edac91f68159bd8d59b6231d9bb7a26cb9907dd688ecabdfe7f3d1470dba4daa"
+  },
+  {
+   "id": "2394225",
+   "map": "de_nuke",
+   "event": "CS Asia Championships 2026",
+   "month": "2026-05",
+   "score": [
+    10,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "cac2026/2394225-falcons-vs-mouz/falcons-vs-mouz-m3-nuke.dem",
+   "size": 462824600,
+   "sha256": "13db422321d925adda20dd56794fb7273a8b40d2a8255f2219eff458b50a58dd"
+  },
+  {
+   "id": "2394228",
+   "map": "de_ancient",
+   "event": "CS Asia Championships 2026",
+   "month": "2026-05",
+   "score": [
+    9,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "cac2026/2394228-falcons-vs-legacy/falcons-vs-legacy-m2-ancient.dem",
+   "size": 469535273,
+   "sha256": "7c317339628d4658c6339c8a716ba82c4cb58eaf64442356b1772d8a2fdb98db"
+  },
+  {
+   "id": "2394228",
+   "map": "de_dust2",
+   "event": "CS Asia Championships 2026",
+   "month": "2026-05",
+   "score": [
+    6,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "cac2026/2394228-falcons-vs-legacy/falcons-vs-legacy-m4-dust2.dem",
+   "size": 386491089,
+   "sha256": "0e50052120d176bfc4f9886c6e71e41afa70a32740abcffafb04179ad5aa39ab"
+  },
+  {
+   "id": "2394228",
+   "map": "de_mirage",
+   "event": "CS Asia Championships 2026",
+   "month": "2026-05",
+   "score": [
+    6,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "cac2026/2394228-falcons-vs-legacy/falcons-vs-legacy-m3-mirage.dem",
+   "size": 414901811,
+   "sha256": "bddf78636fa318cbf7a008d7ab1dc0442a42a6046461e07bb21ac2b274d7b4a9"
+  },
+  {
+   "id": "2394228",
+   "map": "de_nuke",
+   "event": "CS Asia Championships 2026",
+   "month": "2026-05",
+   "score": [
+    11,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "cac2026/2394228-falcons-vs-legacy/falcons-vs-legacy-m1-nuke.dem",
+   "size": 483531297,
+   "sha256": "2b08640110e8c619f1f2d711fe13772c039e7f668e3a43994f9d57b66f50b730"
+  },
+  {
+   "id": "2394865",
+   "map": "de_mirage",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    5,
+    13
+   ],
+   "players": [
+    "donk",
+    "sh1ro"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394865-spirit-vs-betboom-iem-cologne-major-2026-stage-2/spirit-vs-betboom-mirage.dem",
+   "size": 389500540,
+   "sha256": "f7e03662bc3f74b841d8cb5abaf11749b56629fb385e37e13cd91292ce81e636"
+  },
+  {
+   "id": "2394879",
+   "map": "de_mirage",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    1,
+    13
+   ],
+   "players": [
+    "donk",
+    "sh1ro"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394879-spirit-vs-mibr-iem-cologne-major-2026-stage-2/spirit-vs-mibr-mirage.dem",
+   "size": 275043324,
+   "sha256": "18e15e321f139e53000e0e219c35b07e1f298685311a4c1b2431d381ea278549"
+  },
+  {
+   "id": "2394888",
+   "map": "de_mirage",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    3,
+    13
+   ],
+   "players": [
+    "donk",
+    "sh1ro"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394888-spirit-vs-9z-iem-cologne-major-2026-stage-2/spirit-vs-9z-m1-mirage.dem",
+   "size": 337817005,
+   "sha256": "e4b78b3f9e3378e5ac5ee85c02f672f9bdf9c59ae586c76fa6bb41534201729c"
+  },
+  {
+   "id": "2394888",
+   "map": "de_nuke",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    1,
+    13
+   ],
+   "players": [
+    "donk",
+    "sh1ro"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394888-spirit-vs-9z-iem-cologne-major-2026-stage-2/spirit-vs-9z-m2-nuke.dem",
+   "size": 286595504,
+   "sha256": "3b572b2eab73f1a38f432e29b9075100977368a206fc48f525536e779b578b22"
+  },
+  {
+   "id": "2394898",
+   "map": "de_anubis",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    5,
+    13
+   ],
+   "players": [
+    "ZywOo",
+    "ropz",
+    "flameZ"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394898-vitality-vs-fut-iem-cologne-major/vitality-vs-fut-m1-anubis.dem",
+   "size": 412518525,
+   "sha256": "62bf044a88e4e62eac46f95bd3039421db920353f55a0d61f3ee925ce635a0bd"
+  },
+  {
+   "id": "2394898",
+   "map": "de_nuke",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    8,
+    13
+   ],
+   "players": [
+    "ZywOo",
+    "ropz",
+    "flameZ"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394898-vitality-vs-fut-iem-cologne-major/vitality-vs-fut-m3-nuke.dem",
+   "size": 395685173,
+   "sha256": "1d69669e959aeab2b6ff513a2fb75cdd600f485f0d62adb9237adb86217ba776"
+  },
+  {
+   "id": "2394898",
+   "map": "de_overpass",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    2,
+    13
+   ],
+   "players": [
+    "ZywOo",
+    "ropz",
+    "flameZ"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394898-vitality-vs-fut-iem-cologne-major/vitality-vs-fut-m2-overpass.dem",
+   "size": 338405952,
+   "sha256": "7b11f65d5806d18df797aeef568563fbdff101d6df283e53ffbccc73c5f0b95e"
+  },
+  {
+   "id": "2394899",
+   "map": "de_ancient",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    13,
+    16
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394899-falcons-vs-g2-iem-cologne-major/falcons-vs-g2-m3-ancient.dem",
+   "size": 604198596,
+   "sha256": "a8378f64da98eda3231749973556e4c6c2eb2e9c8962a29bfcd6e308837fb00f"
+  },
+  {
+   "id": "2394899",
+   "map": "de_dust2",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    8,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394899-falcons-vs-g2-iem-cologne-major/falcons-vs-g2-m2-dust2.dem",
+   "size": 471408904,
+   "sha256": "ee6e7293998375fd17de79d3e092c4b9f2a3378b9bab02f8c060a13e7cccd9fe"
+  },
+  {
+   "id": "2394899",
+   "map": "de_inferno",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    10,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394899-falcons-vs-g2-iem-cologne-major/falcons-vs-g2-m1-inferno.dem",
+   "size": 542688134,
+   "sha256": "4f1796a865928e79e8286a32fd2a8242060e7a53f945c8c2a541e413702f667f"
+  },
+  {
+   "id": "2394900",
+   "map": "de_anubis",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    8,
+    13
+   ],
+   "players": [
+    "donk",
+    "sh1ro",
+    "b1t",
+    "w0nderful"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394900-natus-vincere-vs-spirit-iem-cologne-major/natus-vincere-vs-spirit-m2-anubis.dem",
+   "size": 486955729,
+   "sha256": "8ae575cacb202bbcf13b26ccd6984c01bd95eeb0243a74daa74fa53e15321db2"
+  },
+  {
+   "id": "2394900",
+   "map": "de_dust2",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    1,
+    13
+   ],
+   "players": [
+    "donk",
+    "sh1ro",
+    "b1t",
+    "w0nderful"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394900-natus-vincere-vs-spirit-iem-cologne-major/natus-vincere-vs-spirit-m1-dust2.dem",
+   "size": 331960514,
+   "sha256": "00bdd0bfd427775a3cd1844a726c84353dad37517b89a887597a895ba4fc88ff"
+  },
+  {
+   "id": "2394902",
+   "map": "de_anubis",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    7,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394902-aurora-vs-monte-iem-cologne-major/aurora-vs-monte-m2-anubis.dem",
+   "size": 458075046,
+   "sha256": "1fc6569ffb45f71fd1785e463d301ea9db439485eafb846eb5fc10454a7026d7"
+  },
+  {
+   "id": "2394902",
+   "map": "de_nuke",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    10,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394902-aurora-vs-monte-iem-cologne-major/aurora-vs-monte-m1-nuke.dem",
+   "size": 455015765,
+   "sha256": "bae1ad2c5680f319c85070f89402dee309fecbc9bb61747f1f2934e3166833b7"
+  },
+  {
+   "id": "2394975",
+   "map": "de_ancient",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    10,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394975-falcons-vs-betboom-iem-cologne-major/falcons-vs-betboom-m2-ancient.dem",
+   "size": 458986145,
+   "sha256": "171fe55bc287ce0c0c4063852683878f968a88ac977a706eb6866b143c0d108a"
+  },
+  {
+   "id": "2394975",
+   "map": "de_nuke",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    11,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394975-falcons-vs-betboom-iem-cologne-major/falcons-vs-betboom-m1-nuke.dem",
+   "size": 486124012,
+   "sha256": "e2caf278e69304d1ade9d47eabc1dc807bc8afd475e9d10b8e05fbb1b02159e8"
+  },
+  {
+   "id": "2394976",
+   "map": "de_ancient",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    10,
+    13
+   ],
+   "players": [
+    "b1t",
+    "w0nderful"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394976-natus-vincere-vs-legacy-iem-cologne-major/natus-vincere-vs-legacy-m2-ancient.dem",
+   "size": 476449159,
+   "sha256": "4b153aa1f48cd8a6908dcbb5223b0789bb2afb6ad8579a37e6dbb14eaa540c24"
+  },
+  {
+   "id": "2394976",
+   "map": "de_inferno",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    4,
+    13
+   ],
+   "players": [
+    "b1t",
+    "w0nderful"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394976-natus-vincere-vs-legacy-iem-cologne-major/natus-vincere-vs-legacy-m1-inferno.dem",
+   "size": 425564140,
+   "sha256": "1166d7f4d8de179a16108a49c0458179af5aa1566a0e12a1efbb2ec031d705dd"
+  },
+  {
+   "id": "2394977",
+   "map": "de_anubis",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    4,
+    13
+   ],
+   "players": [
+    "donk",
+    "sh1ro",
+    "XANTARES"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394977-aurora-vs-spirit-iem-cologne-major/aurora-vs-spirit-m2-anubis.dem",
+   "size": 400998662,
+   "sha256": "c417704462f1c8ad73534a8f3ff7ea4b6d36210044d48b84f1e402b921041a7e"
+  },
+  {
+   "id": "2394977",
+   "map": "de_dust2",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    9,
+    13
+   ],
+   "players": [
+    "donk",
+    "sh1ro",
+    "XANTARES"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394977-aurora-vs-spirit-iem-cologne-major/aurora-vs-spirit-m1-dust2.dem",
+   "size": 502093784,
+   "sha256": "3b87800b0677847accbf041a2967d0a32e1cfda522b53468947d09d35e2d6a39"
+  },
+  {
+   "id": "2394977",
+   "map": "de_nuke",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    5,
+    13
+   ],
+   "players": [
+    "donk",
+    "sh1ro",
+    "XANTARES"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394977-aurora-vs-spirit-iem-cologne-major/aurora-vs-spirit-m3-nuke.dem",
+   "size": 376744793,
+   "sha256": "50f55aeacf0022902f1553d82c2c76d25321919ee0828658408bca635ac9c74f"
+  },
+  {
+   "id": "2394978",
+   "map": "de_dust2",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    11,
+    13
+   ],
+   "players": [
+    "ZywOo",
+    "ropz",
+    "flameZ"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394978-vitality-vs-9z-iem-cologne-major/vitality-vs-9z-m3-dust2.dem",
+   "size": 505106232,
+   "sha256": "9ea67528096a1cfaf1080ba6fb48a65de04c35ae5d777391143f023322b7c72f"
+  },
+  {
+   "id": "2394978",
+   "map": "de_inferno",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    4,
+    13
+   ],
+   "players": [
+    "ZywOo",
+    "ropz",
+    "flameZ"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394978-vitality-vs-9z-iem-cologne-major/vitality-vs-9z-m1-inferno.dem",
+   "size": 401937538,
+   "sha256": "b4ce32dc4ca77b46839af34a3a3e219b46c8b33bcf45cfe4a2667857694d1efd"
+  },
+  {
+   "id": "2394978",
+   "map": "de_mirage",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    9,
+    13
+   ],
+   "players": [
+    "ZywOo",
+    "ropz",
+    "flameZ"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394978-vitality-vs-9z-iem-cologne-major/vitality-vs-9z-m2-mirage.dem",
+   "size": 443548681,
+   "sha256": "3b820c246afc4aeacafe912aed446745786111ca19e9cee2a0eebf91c9ee2566"
+  },
+  {
+   "id": "2394979",
+   "map": "de_ancient",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    13,
+    16
+   ],
+   "players": [
+    "b1t",
+    "w0nderful"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394979-natus-vincere-vs-the-mongolz-iem-cologne-major/natus-vincere-vs-the-mongolz-m2-ancient.dem",
+   "size": 592662476,
+   "sha256": "7389b8850a8acaf2671c73fb23085438376c087421350c705908f248fce517cf"
+  },
+  {
+   "id": "2394979",
+   "map": "de_mirage",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    6,
+    13
+   ],
+   "players": [
+    "b1t",
+    "w0nderful"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394979-natus-vincere-vs-the-mongolz-iem-cologne-major/natus-vincere-vs-the-mongolz-m3-mirage.dem",
+   "size": 384000259,
+   "sha256": "5d30f5c0e9f01373a85417a4cb69c0ba47256167c61cbec683d1da4de47979c4"
+  },
+  {
+   "id": "2394979",
+   "map": "de_nuke",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    8,
+    13
+   ],
+   "players": [
+    "b1t",
+    "w0nderful"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394979-natus-vincere-vs-the-mongolz-iem-cologne-major/natus-vincere-vs-the-mongolz-m1-nuke.dem",
+   "size": 429770654,
+   "sha256": "278bd6e4f3a30ade5404befdda14cb5d30d684afd9b2cf34674eb5e5a332827e"
+  },
+  {
+   "id": "2394981",
+   "map": "de_anubis",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    7,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394981-aurora-vs-g2-iem-cologne-major/aurora-vs-g2-m2-anubis.dem",
+   "size": 448435341,
+   "sha256": "f65883b77fd1eec4f7e53c5623db1245047c8d8c7e556380211c7b5416426ee5"
+  },
+  {
+   "id": "2394981",
+   "map": "de_overpass",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    8,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394981-aurora-vs-g2-iem-cologne-major/aurora-vs-g2-m1-overpass.dem",
+   "size": 470328408,
+   "sha256": "c9ec2eec721a3fe1c4874bfe589b890aaa569d579689a87e599fd7169ecf0275"
+  },
+  {
+   "id": "2394982",
+   "map": "de_dust2",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    11,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394982-falcons-vs-monte-iem-cologne-major/falcons-vs-monte-m2-dust2.dem",
+   "size": 523653896,
+   "sha256": "c0aa3837423c3f357eeeb516f83a6b3c79cbd2fa7f548ba216ae15fbbdef36e0"
+  },
+  {
+   "id": "2394982",
+   "map": "de_inferno",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    9,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394982-falcons-vs-monte-iem-cologne-major/falcons-vs-monte-m1-inferno.dem",
+   "size": 541149884,
+   "sha256": "5aedd74d30bd3983f743f42e8b9549fd8a0a6aea58c7accccd5da5478195b2a5"
+  },
+  {
+   "id": "2394982",
+   "map": "de_mirage",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    10,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394982-falcons-vs-monte-iem-cologne-major/falcons-vs-monte-m3-mirage.dem",
+   "size": 488750913,
+   "sha256": "bae10bd341debfa0eb6788e7d996f981299399b9e4df5cefb0a2bea116f94e8b"
+  },
+  {
+   "id": "2394983",
+   "map": "de_inferno",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    4,
+    13
+   ],
+   "players": [
+    "ZywOo",
+    "ropz",
+    "flameZ"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394983-vitality-vs-mouz-iem-cologne-major/vitality-vs-mouz-m3-inferno.dem",
+   "size": 391747578,
+   "sha256": "3f5e4cbba1544bccfd0291f60a0b2b71a74b710f3616b71421148c9843ade87f"
+  },
+  {
+   "id": "2394983",
+   "map": "de_mirage",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    9,
+    13
+   ],
+   "players": [
+    "ZywOo",
+    "ropz",
+    "flameZ"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394983-vitality-vs-mouz-iem-cologne-major/vitality-vs-mouz-m1-mirage.dem",
+   "size": 469136106,
+   "sha256": "b125077bb02e251fcc31a8fefa459bdbf4c5a674ef560fac6e9ea4df4be3e1f4"
+  },
+  {
+   "id": "2394986",
+   "map": "de_dust2",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    14,
+    16
+   ],
+   "players": [
+    "donk",
+    "sh1ro"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394986-spirit-vs-9z-iem-cologne-major/spirit-vs-9z-m3-dust2.dem",
+   "size": 635776888,
+   "sha256": "2bc9d6ba4088fe2e74371fc9faab1effdf241a0450823d9a83e39cbf6c0ae8cf"
+  },
+  {
+   "id": "2394986",
+   "map": "de_mirage",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    13,
+    16
+   ],
+   "players": [
+    "donk",
+    "sh1ro"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394986-spirit-vs-9z-iem-cologne-major/spirit-vs-9z-m2-mirage.dem",
+   "size": 585961005,
+   "sha256": "416e409951c458dd86e88c5fe522cbd5d6548be6ac8756382aa8d9be420cba7e"
+  },
+  {
+   "id": "2394986",
+   "map": "de_overpass",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    12,
+    16
+   ],
+   "players": [
+    "donk",
+    "sh1ro"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394986-spirit-vs-9z-iem-cologne-major/spirit-vs-9z-m1-overpass.dem",
+   "size": 607678638,
+   "sha256": "47a4fc1f724c52d43536016e7f691ba9926d3dab169c65606173a35f297807c4"
+  },
+  {
+   "id": "2394989",
+   "map": "de_nuke",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    11,
+    13
+   ],
+   "players": [
+    "ZywOo",
+    "ropz",
+    "flameZ"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394989-betboom-vs-vitality-iem-cologne-major/betboom-vs-vitality-m2-nuke.dem",
+   "size": 490218113,
+   "sha256": "529a1618324fbea7e8fd26157f38b62d0da35339aefd7d2d0e87106e3b3d15a9"
+  },
+  {
+   "id": "2394989",
+   "map": "de_overpass",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    8,
+    13
+   ],
+   "players": [
+    "ZywOo",
+    "ropz",
+    "flameZ"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394989-betboom-vs-vitality-iem-cologne-major/betboom-vs-vitality-m1-overpass.dem",
+   "size": 460199272,
+   "sha256": "1b1659553eb708bebdf96a26718db18fdca7ae2115a0d3d87d5cb5c67902b011"
+  },
+  {
+   "id": "2394990",
+   "map": "de_dust2",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    5,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394990-aurora-vs-9z-iem-cologne-major/aurora-vs-9z-m2-dust2.dem",
+   "size": 343384505,
+   "sha256": "8f4cb09844ac1cb52c3352d706f6d9fe59d7fa20fb52215e92d9fd9c5b9b5845"
+  },
+  {
+   "id": "2394990",
+   "map": "de_nuke",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    1,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394990-aurora-vs-9z-iem-cologne-major/aurora-vs-9z-m1-nuke.dem",
+   "size": 271771689,
+   "sha256": "3b7deb269b7684a9e5d02f8c20ec4fcf131b503083731d8c9fcd98d25430154f"
+  },
+  {
+   "id": "2394991",
+   "map": "de_dust2",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    3,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "b1t",
+    "kyousuke",
+    "w0nderful"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394991-natus-vincere-vs-falcons-iem-cologne-major/natus-vincere-vs-falcons-m1-dust2.dem",
+   "size": 370004848,
+   "sha256": "9b8bd95004a4891ad2192615ea81f8ae7b77073c98a3df4c0124e079e64dc336"
+  },
+  {
+   "id": "2394991",
+   "map": "de_mirage",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    7,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "b1t",
+    "kyousuke",
+    "w0nderful"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394991-natus-vincere-vs-falcons-iem-cologne-major/natus-vincere-vs-falcons-m2-mirage.dem",
+   "size": 425864028,
+   "sha256": "585dc788768f6100b762e4560a88ee517ded5f0939945b549934f1dfd16aa732"
+  },
+  {
+   "id": "2394995",
+   "map": "de_dust2",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    11,
+    13
+   ],
+   "players": [
+    "b1t",
+    "w0nderful"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394995-natus-vincere-vs-g2-iem-cologne-major/natus-vincere-vs-g2-m1-dust2.dem",
+   "size": 554493121,
+   "sha256": "297c047a0da8aa13b6ab93c55840b3b1deb3b585dbe3e9f0a919929591a0cea8"
+  },
+  {
+   "id": "2394995",
+   "map": "de_inferno",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    14,
+    16
+   ],
+   "players": [
+    "b1t",
+    "w0nderful"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394995-natus-vincere-vs-g2-iem-cologne-major/natus-vincere-vs-g2-m2-inferno.dem",
+   "size": 720395439,
+   "sha256": "bda9c407c1a2e1a63eaa9b231cff6549c5dc6cd892770e3fa138744c79e9e166"
+  },
+  {
+   "id": "2394996",
+   "map": "de_anubis",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    9,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394996-aurora-vs-betboom-iem-cologne-major/aurora-vs-betboom-m2-anubis.dem",
+   "size": 467475668,
+   "sha256": "2c29d018afd6407327e51cd5e7f571738da216399158d83116772a12e20dd844"
+  },
+  {
+   "id": "2394996",
+   "map": "de_nuke",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    6,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394996-aurora-vs-betboom-iem-cologne-major/aurora-vs-betboom-m1-nuke.dem",
+   "size": 370018042,
+   "sha256": "7caaee1c3d28478676b958472a5f09022d53ee9ad92be989ba1b085d6cbb5582"
+  },
+  {
+   "id": "2394998",
+   "map": "de_dust2",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    14,
+    16
+   ],
+   "players": [
+    "donk",
+    "sh1ro"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394998-g2-vs-spirit-iem-cologne-major/g2-vs-spirit-m2-dust2.dem",
+   "size": 664984264,
+   "sha256": "6836459737594cb0cb70a5bf1859c429e6328ddf2a958bbea61131a40fb313c9"
+  },
+  {
+   "id": "2394999",
+   "map": "de_dust2",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    11,
+    13
+   ],
+   "players": [
+    "ZywOo",
+    "m0NESY",
+    "NiKo",
+    "ropz",
+    "kyousuke",
+    "flameZ"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394999-falcons-vs-vitality-iem-cologne-major/falcons-vs-vitality-m3-dust2.dem",
+   "size": 573232932,
+   "sha256": "b1f774854606e9051ee571aae95d02f477103b5e3665c196b3d09a8567e11693"
+  },
+  {
+   "id": "2394999",
+   "map": "de_inferno",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    11,
+    13
+   ],
+   "players": [
+    "ZywOo",
+    "m0NESY",
+    "NiKo",
+    "ropz",
+    "kyousuke",
+    "flameZ"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2394999-falcons-vs-vitality-iem-cologne-major/falcons-vs-vitality-m2-inferno.dem",
+   "size": 592871000,
+   "sha256": "b61c040074f84f1f2c1b683642923243dbe123c2a0c70ed3c0670b0e4cd7a265"
+  },
+  {
+   "id": "2395000",
+   "map": "de_dust2",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    9,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2395000-aurora-vs-furia-iem-cologne-major/aurora-vs-furia-m1-dust2.dem",
+   "size": 493733753,
+   "sha256": "46e2432b89e7f28fbb6204454399c461031efcd1eeebd715e970b64f5ef28736"
+  },
+  {
+   "id": "2395000",
+   "map": "de_nuke",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    4,
+    13
+   ],
+   "players": [
+    "XANTARES"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2395000-aurora-vs-furia-iem-cologne-major/aurora-vs-furia-m2-nuke.dem",
+   "size": 376676299,
+   "sha256": "8b60fb90b2a82a96a73f8c9ed834abe94618a9753166075492eb0066cbe89921"
+  },
+  {
+   "id": "2395001",
+   "map": "de_anubis",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    14,
+    16
+   ],
+   "players": [
+    "donk",
+    "m0NESY",
+    "NiKo",
+    "sh1ro",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2395001-spirit-vs-falcons-iem-cologne-major/spirit-vs-falcons-m1-anubis.dem",
+   "size": 684172983,
+   "sha256": "56e408f7ccae2285a037db0f4e9189853ffb06f9d6aa9e7345c3d219a3809c33"
+  },
+  {
+   "id": "2395001",
+   "map": "de_dust2",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    12,
+    16
+   ],
+   "players": [
+    "donk",
+    "m0NESY",
+    "NiKo",
+    "sh1ro",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2395001-spirit-vs-falcons-iem-cologne-major/spirit-vs-falcons-m3-dust2.dem",
+   "size": 589311777,
+   "sha256": "74325212aead5bd7df8e4ab91c8767665d36ca9878cb833f60e19ab0983d442c"
+  },
+  {
+   "id": "2395001",
+   "map": "de_mirage",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    8,
+    13
+   ],
+   "players": [
+    "donk",
+    "m0NESY",
+    "NiKo",
+    "sh1ro",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2395001-spirit-vs-falcons-iem-cologne-major/spirit-vs-falcons-m2-mirage.dem",
+   "size": 453977283,
+   "sha256": "016036e5b8c3b9229d9e09adfeeef958fd911d6e1bad54c006fa757beeda023a"
+  },
+  {
+   "id": "2395002",
+   "map": "de_anubis",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    8,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2395002-furia-vs-falcons-iem-cologne-major/furia-vs-falcons-m2-anubis.dem",
+   "size": 506821339,
+   "sha256": "89907025d5d5c3d05ef7859d8437303cc83ff1be0be8bb3c92e14c6a774c5fa8"
+  },
+  {
+   "id": "2395002",
+   "map": "de_inferno",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    8,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2395002-furia-vs-falcons-iem-cologne-major/furia-vs-falcons-m3-inferno.dem",
+   "size": 534641919,
+   "sha256": "374b2f600880e2f8b0437314924b3745c2b0d32e63d53abbedd8bfd52ab8b0b8"
+  },
+  {
+   "id": "2395002",
+   "map": "de_mirage",
+   "event": "IEM Cologne Major 2026",
+   "month": "2026-06",
+   "score": [
+    8,
+    13
+   ],
+   "players": [
+    "m0NESY",
+    "NiKo",
+    "kyousuke"
+   ],
+   "repo": "cs2povarchive/cs2-demos",
+   "path": "iem_cologne_major_2026/2395002-furia-vs-falcons-iem-cologne-major/furia-vs-falcons-m1-mirage.dem",
+   "size": 438520684,
+   "sha256": "04f26f0f092f24fd13e7939dc56e72a3783a61872500b97b09810ed5a2363697"
+  }
+ ]
+}

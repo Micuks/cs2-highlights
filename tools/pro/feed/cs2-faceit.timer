@@ -1,0 +1,10 @@
+[Unit]
+Description=Refresh one FACEIT player at a time
+
+[Timer]
+OnCalendar=*-*-* 01,05,09,13,17,21:23:00
+RandomizedDelaySec=15min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

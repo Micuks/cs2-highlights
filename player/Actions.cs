@@ -16,11 +16,12 @@ internal sealed partial class PlayerWindow
 
     private void OpenShare(object sender, RoutedEventArgs e)
     {
+        CloseEpisodes();
         if (current == null || exporting) return;
         Pause();
-        DialogTitle.Text = "分享视频";
+        DialogTitle.Text = $"分享视频 · {(IsRebuilt(current.Map) ? RebuiltDetail : EditionLabel)}";
         Scope.Items.Clear();
-        Scope.Items.Add("整局集锦");
+        Scope.Items.Add(edition == Edition.Original ? "整局素材" : "整部集锦");
         foreach (var c in current.Rounds) Scope.Items.Add($"第 {c.Round} 回合 · {Caption(c)}");
         Scope.SelectedIndex = 0;
         Options.Visibility = Visibility.Collapsed;
@@ -31,6 +32,7 @@ internal sealed partial class PlayerWindow
 
     private void OpenSettings(object sender, RoutedEventArgs e)
     {
+        CloseEpisodes();
         Pause();
         DialogTitle.Text = "播放设置";
         Sharing.Visibility = Visibility.Collapsed;
@@ -69,8 +71,18 @@ internal sealed partial class PlayerWindow
     private void ShowFile(object sender, RoutedEventArgs e)
     {
         if (check) return;
-        var selected = HistoryTab.IsSelected ? null : current;
-        try { Explore(selected == null ? Program.Root : library.FileFor(selected.Name), selected != null); }
+        var selected = PlaybackTab.IsSelected ? current : null;
+        try
+        {
+            if (selected != null) Explore(CurrentLibrary.FileFor(selected.Name), true);
+            else if (GalleryTab.IsSelected)
+            {
+                var dir = Directory.CreateDirectory(CutRoot);
+                if (dir.Attributes.HasFlag(FileAttributes.ReparsePoint)) throw new IOException();
+                Explore(dir.FullName, false);
+            }
+            else Explore(Program.Root, false);
+        }
         catch (Exception ex) { Program.Log("Reveal: " + ex.Message); Notify("找不到本地视频"); }
     }
 
@@ -87,8 +99,8 @@ internal sealed partial class PlayerWindow
         Export.IsEnabled = Share.IsEnabled = false;
         try
         {
-            string file = index < 0 ? library.FileFor(current.Name) :
-                await library.ExportAsync(current.Name, current.Rounds[index].Round);
+            string file = index < 0 ? CurrentLibrary.FileFor(current.Name) :
+                await CurrentLibrary.ExportAsync(current.Name, current.Rounds[index].Round);
             if (closed || retiring || WindowState == WindowState.Minimized || (!live && playing.WaitOne(0))) return;
             switch (operation)
             {

@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>HighlightsHistory</AssemblyName>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup><InternalsVisibleTo Include="HistoryTests" /></ItemGroup>
+  <ItemGroup><Compile Include="../player/Library.cs" Link="Library.cs" /></ItemGroup>
+  <ItemGroup><None Update="Audio/Pulse.wav;Audio/Breakline.wav;Audio/Switchblade.wav;Audio/Orbit.wav;Audio/Nightshift.wav;Audio/Rift.wav" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" /></ItemGroup>
+  <ItemGroup><Compile Include="../shared/PerfectAccount.cs" Link="PerfectAccount.cs" /></ItemGroup>
+  <ItemGroup><None Update="perfect_sync.py" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" /></ItemGroup>
+  <ItemGroup><Compile Include="../shared/DemoRetention.cs" Link="DemoRetention.cs" /></ItemGroup>
+  <ItemGroup><Compile Include="../shared/HeatData.cs" Link="HeatData.cs" /></ItemGroup>
+  <ItemGroup><Compile Include="../shared/HeatReferences.cs" Link="HeatReferences.cs" /></ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="HighlightsReplay" />
+    <!-- The game launcher is never present in the recording PC's worker. -->
+    <Compile Remove="ReplayCsdm.cs" />
+  </ItemGroup>
+</Project>

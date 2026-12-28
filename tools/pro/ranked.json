@@ -1,0 +1,316 @@
+{
+  "edition": {
+    "year": 2025,
+    "top5": [
+      "ZywOo",
+      "donk",
+      "ropz",
+      "m0NESY",
+      "sh1ro"
+    ],
+    "sequence": 1,
+    "published": "2026-12-28T15:33:48+00:00"
+  },
+  "faceit": [
+    {
+      "name": "ZywOo",
+      "map": "de_ancient",
+      "first": "2026-04-09",
+      "last": "2026-08-27",
+      "games": 2,
+      "wins": 0,
+      "kills": 42,
+      "deaths": 31
+    },
+    {
+      "name": "ZywOo",
+      "map": "de_anubis",
+      "first": "2026-04-06",
+      "last": "2026-11-19",
+      "games": 7,
+      "wins": 6,
+      "kills": 171,
+      "deaths": 109
+    },
+    {
+      "name": "ZywOo",
+      "map": "de_cache",
+      "first": "2026-07-29",
+      "last": "2026-11-24",
+      "games": 9,
+      "wins": 7,
+      "kills": 172,
+      "deaths": 111
+    },
+    {
+      "name": "ZywOo",
+      "map": "de_dust2",
+      "first": "2026-04-06",
+      "last": "2026-11-25",
+      "games": 10,
+      "wins": 9,
+      "kills": 240,
+      "deaths": 101
+    },
+    {
+      "name": "ZywOo",
+      "map": "de_inferno",
+      "first": "2026-11-21",
+      "last": "2026-11-21",
+      "games": 1,
+      "wins": 1,
+      "kills": 16,
+      "deaths": 8
+    },
+    {
+      "name": "ZywOo",
+      "map": "de_mirage",
+      "first": "2026-03-31",
+      "last": "2026-11-24",
+      "games": 11,
+      "wins": 7,
+      "kills": 252,
+      "deaths": 156
+    },
+    {
+      "name": "ZywOo",
+      "map": "de_nuke",
+      "first": "2026-04-09",
+      "last": "2026-11-25",
+      "games": 4,
+      "wins": 3,
+      "kills": 78,
+      "deaths": 51
+    },
+    {
+      "name": "ZywOo",
+      "map": "de_overpass",
+      "first": "2026-04-06",
+      "last": "2026-04-06",
+      "games": 1,
+      "wins": 1,
+      "kills": 25,
+      "deaths": 12
+    },
+    {
+      "name": "donk",
+      "map": "de_ancient",
+      "first": "2026-10-07",
+      "last": "2026-12-25",
+      "games": 4,
+      "wins": 2,
+      "kills": 85,
+      "deaths": 76
+    },
+    {
+      "name": "donk",
+      "map": "de_anubis",
+      "first": "2026-10-16",
+      "last": "2026-12-24",
+      "games": 5,
+      "wins": 2,
+      "kills": 120,
+      "deaths": 66
+    },
+    {
+      "name": "donk",
+      "map": "de_cache",
+      "first": "2026-10-07",
+      "last": "2026-12-28",
+      "games": 7,
+      "wins": 4,
+      "kills": 173,
+      "deaths": 97
+    },
+    {
+      "name": "donk",
+      "map": "de_dust2",
+      "first": "2026-10-05",
+      "last": "2026-12-25",
+      "games": 11,
+      "wins": 8,
+      "kills": 258,
+      "deaths": 163
+    },
+    {
+      "name": "donk",
+      "map": "de_mirage",
+      "first": "2026-10-07",
+      "last": "2026-12-27",
+      "games": 22,
+      "wins": 15,
+      "kills": 477,
+      "deaths": 311
+    },
+    {
+      "name": "donk",
+      "map": "de_nuke",
+      "first": "2026-11-05",
+      "last": "2026-11-05",
+      "games": 1,
+      "wins": 0,
+      "kills": 21,
+      "deaths": 23
+    },
+    {
+      "name": "m0NESY",
+      "map": "de_ancient",
+      "first": "2026-09-04",
+      "last": "2026-11-21",
+      "games": 9,
+      "wins": 5,
+      "kills": 212,
+      "deaths": 129
+    },
+    {
+      "name": "m0NESY",
+      "map": "de_anubis",
+      "first": "2026-09-02",
+      "last": "2026-10-20",
+      "games": 9,
+      "wins": 7,
+      "kills": 171,
+      "deaths": 117
+    },
+    {
+      "name": "m0NESY",
+      "map": "de_dust2",
+      "first": "2026-08-25",
+      "last": "2026-11-20",
+      "games": 7,
+      "wins": 4,
+      "kills": 157,
+      "deaths": 94
+    },
+    {
+      "name": "m0NESY",
+      "map": "de_inferno",
+      "first": "2026-09-15",
+      "last": "2026-09-15",
+      "games": 1,
+      "wins": 1,
+      "kills": 21,
+      "deaths": 17
+    },
+    {
+      "name": "m0NESY",
+      "map": "de_mirage",
+      "first": "2026-08-24",
+      "last": "2026-11-21",
+      "games": 20,
+      "wins": 13,
+      "kills": 431,
+      "deaths": 294
+    },
+    {
+      "name": "m0NESY",
+      "map": "de_nuke",
+      "first": "2026-08-24",
+      "last": "2026-11-18",
+      "games": 3,
+      "wins": 2,
+      "kills": 70,
+      "deaths": 44
+    },
+    {
+      "name": "ropz",
+      "map": "de_anubis",
+      "first": "2025-04-25",
+      "last": "2025-04-25",
+      "games": 1,
+      "wins": 1,
+      "kills": 18,
+      "deaths": 6
+    },
+    {
+      "name": "ropz",
+      "map": "de_dust2",
+      "first": "2025-04-25",
+      "last": "2025-04-25",
+      "games": 2,
+      "wins": 2,
+      "kills": 30,
+      "deaths": 22
+    },
+    {
+      "name": "ropz",
+      "map": "de_mirage",
+      "first": "2025-04-25",
+      "last": "2025-04-25",
+      "games": 1,
+      "wins": 1,
+      "kills": 16,
+      "deaths": 9
+    },
+    {
+      "name": "ropz",
+      "map": "de_train",
+      "first": "2025-07-31",
+      "last": "2025-07-31",
+      "games": 1,
+      "wins": 1,
+      "kills": 11,
+      "deaths": 13
+    },
+    {
+      "name": "sh1ro",
+      "map": "de_ancient",
+      "first": "2026-10-09",
+      "last": "2026-12-09",
+      "games": 7,
+      "wins": 6,
+      "kills": 119,
+      "deaths": 79
+    },
+    {
+      "name": "sh1ro",
+      "map": "de_anubis",
+      "first": "2026-10-08",
+      "last": "2026-11-03",
+      "games": 3,
+      "wins": 1,
+      "kills": 67,
+      "deaths": 49
+    },
+    {
+      "name": "sh1ro",
+      "map": "de_cache",
+      "first": "2026-11-02",
+      "last": "2026-11-03",
+      "games": 2,
+      "wins": 1,
+      "kills": 39,
+      "deaths": 32
+    },
+    {
+      "name": "sh1ro",
+      "map": "de_dust2",
+      "first": "2026-10-08",
+      "last": "2026-12-09",
+      "games": 17,
+      "wins": 13,
+      "kills": 363,
+      "deaths": 233
+    },
+    {
+      "name": "sh1ro",
+      "map": "de_mirage",
+      "first": "2026-10-08",
+      "last": "2026-12-10",
+      "games": 17,
+      "wins": 11,
+      "kills": 321,
+      "deaths": 243
+    },
+    {
+      "name": "sh1ro",
+      "map": "de_nuke",
+      "first": "2026-10-08",
+      "last": "2026-12-09",
+      "games": 4,
+      "wins": 2,
+      "kills": 73,
+      "deaths": 62
+    }
+  ]
+}

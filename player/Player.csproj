@@ -15,4 +15,8 @@
   <ItemGroup>
     <Using Include="System.IO" />
   </ItemGroup>
+  <ItemGroup><Compile Include="../shared/PerfectAccount.cs" Link="PerfectAccount.cs" /></ItemGroup>
+  <ItemGroup><Compile Include="../shared/DemoRetention.cs" Link="DemoRetention.cs" /></ItemGroup>
+  <ItemGroup><Compile Include="../shared/HeatData.cs" Link="HeatData.cs" /></ItemGroup>
+  <ItemGroup><Compile Include="../shared/HeatReferences.cs" Link="HeatReferences.cs" /></ItemGroup>
 </Project>

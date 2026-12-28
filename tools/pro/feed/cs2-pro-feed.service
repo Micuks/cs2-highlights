@@ -1,0 +1,22 @@
+[Unit]
+Description=Private CS2 tournament heat map server
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=@ROOT@
+ExecStart=@ROOT@/venv/bin/python -B @ROOT@/app/serve.py @ROOT@
+Environment=DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_NOLOGO=1 DOTNET_PROCESSOR_COUNT=2
+Restart=on-failure
+RestartSec=60s
+TimeoutStopSec=20
+Nice=15
+IOSchedulingClass=idle
+NoNewPrivileges=yes
+UMask=0077
+MemoryMax=1G
+CPUQuota=100%
+TasksMax=64
+
+[Install]
+WantedBy=default.target

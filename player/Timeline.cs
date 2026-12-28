@@ -34,7 +34,7 @@ public sealed class Timeline : FrameworkElement
 
     public Timeline()
     {
-        Height = 26;
+        Height = 20;
         Focusable = true;
         Cursor = Cursors.Hand;
         AutomationProperties.SetName(this, "播放进度，左右方向键快退或快进 5 秒");

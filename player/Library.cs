@@ -8,7 +8,10 @@ namespace CsHighlights.Player;
 
 internal sealed record Chapter(int Round, int Kills, [property: JsonRequired] int StartFrame, int Frames, int[] KillFrames);
 internal sealed record Movie(string Name, string Url, string Map, string Date, long Size, int Fps,
-    int TotalFrames, Chapter[] Rounds);
+    int TotalFrames, Chapter[] Rounds)
+{
+    internal DateTime WrittenUtc { get; init; }
+}
 
 internal sealed class Library
 {
@@ -52,23 +55,35 @@ internal sealed class Library
     {
         // The fixed recording pattern excludes all path separators, drives and NTFS streams.
         if (ParseName(name, out _) == null) throw new ArgumentException("集锦文件名无效。", nameof(name));
+        if (File.GetAttributes(root).HasFlag(FileAttributes.ReparsePoint)) throw new IOException("目录不能是链接。");
         var file = new FileInfo(Path.Combine(root, name));
         if (!Regular(file)) throw new FileNotFoundException("找不到本地集锦。", name);
         return file.FullName;
     }
 
+    private static Movie? Describe(FileInfo file)
+    {
+        var match = ParseName(file.Name, out var date);
+        if (match == null || !Regular(file)) return null;
+        var index = ReadIndex(file.FullName, match);
+        return new Movie(file.Name, new Uri(file.FullName).AbsoluteUri, index?.Map ?? match.Groups["map"].Value,
+            date.ToString("yyyy-MM-dd HH:mm", Invariant), file.Length, Fps, index?.TotalFrames ?? 0, index?.Rounds ?? [])
+            { WrittenUtc = file.LastWriteTimeUtc };
+    }
+
+    public Movie? Find(string name)
+    {
+        if (ParseName(name, out _) == null || !Directory.Exists(root) ||
+            File.GetAttributes(root).HasFlag(FileAttributes.ReparsePoint)) return null;
+        return Describe(new FileInfo(Path.Combine(root, name)));
+    }
+
     public Movie[] List()
     {
         var movies = new List<Movie>();
-        if (!Directory.Exists(root)) return [];
+        if (!Directory.Exists(root) || File.GetAttributes(root).HasFlag(FileAttributes.ReparsePoint)) return [];
         foreach (var file in new DirectoryInfo(root).EnumerateFiles("*.mp4", SearchOption.TopDirectoryOnly))
-        {
-            var match = ParseName(file.Name, out var date);
-            if (match == null || !Regular(file)) continue;
-            var index = ReadIndex(file.FullName, match);
-            movies.Add(new Movie(file.Name, new Uri(file.FullName).AbsoluteUri, index?.Map ?? match.Groups["map"].Value,
-                date.ToString("yyyy-MM-dd HH:mm", Invariant), file.Length, Fps, index?.TotalFrames ?? 0, index?.Rounds ?? []));
-        }
+            if (Describe(file) is { } movie) movies.Add(movie);
         return movies.OrderByDescending(movie => movie.Name, StringComparer.Ordinal).ToArray();
     }
 

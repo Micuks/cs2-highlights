@@ -6,6 +6,6 @@
     <Nullable>enable</Nullable>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
   </PropertyGroup>
-  <ItemGroup><Compile Remove="audio/**/*.cs;library/**/*.cs" /></ItemGroup>
+  <ItemGroup><Compile Remove="audio/**/*.cs;library/**/*.cs;heat/**/*.cs;heat-ui/**/*.cs;history/**/*.cs" /></ItemGroup>
   <ItemGroup><ProjectReference Include="../src/CsHighlights.csproj" /></ItemGroup>
 </Project>
