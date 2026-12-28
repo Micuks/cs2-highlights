@@ -1,32 +1,30 @@
 # CS2 Highlights · 精彩时刻
 
-![CS2 Highlights · Auto Clips · 3K+ · 1080p60](assets/banner.png)
+**打完一局，直接回看你的三杀、四杀和五杀。** 游戏中自动记录第一视角，局末把达标回合合成一个 MP4。新对局无需下载 Demo，也不用重放整局。
 
-**打完一局，三杀、四杀、五杀已经剪好。** 在自己的第一视角里回看整场高光，挑一回合发给朋友。无需下载、导入或回放 Demo。
+[**下载 Windows x64 版**](https://github.com/Micuks/cs2-highlights/releases/download/v0.2.0/CS2Highlights-win-x64.zip)　·　[安装指南](USAGE.md)　·　[五杀样片 · 1080p60](https://github.com/Micuks/cs2-highlights/releases/download/v0.2.0/dust-ii-ace-1080p60.mp4)　·　[版本说明与校验值](https://github.com/Micuks/cs2-highlights/releases/tag/v0.2.0)
 
-[下载 Windows x64 版](https://github.com/Micuks/cs2-highlights/releases/latest/download/CS2Highlights-win-x64.zip) · [安装与使用](USAGE.md) · [观看三杀样片](https://github.com/Micuks/cs2-highlights/releases/download/v0.1.0/dust-ii-3k.mp4) · [版本说明与校验值](https://github.com/Micuks/cs2-highlights/releases/latest)
+[![播放页。左侧按回合选片，时间轴红点标出每次击杀](assets/layout.png)](assets/layout.png)
 
-Local CS2 highlights for Windows 11 and AMD Radeon. Saves your 3K+ rounds to one MP4 per match, with a native Windows player and per-round export.
+在左侧点回合，或沿时间轴的红点找击杀。按 **L** 打开选集，按 **Ctrl 或 Alt 加 ← / →** 切换整集，按 **Shift 加 ← / →** 切换同一局的回合。
 
-## v0.2.0
+| [选集与连续播放](assets/episodes.png) | [分享整局或单个回合](assets/share.png) |
+| --- | --- |
+| [![播放时展开选集](assets/episodes.png)](assets/episodes.png) | [![复制视频、调用 Windows 分享或复制本地路径](assets/share.png)](assets/share.png) |
 
-- **选集**　按 Ctrl 或 Alt 加 ← / → 切换整集。按 L 浏览缩略图，开启连续播放。Shift 加 ← / → 切换同一局里的回合。
-- **[自动剪辑](https://github.com/Micuks/cs2-highlights/releases/download/v0.2.0/History.zip)**　可选空闲任务保留原片，另做原声精剪与节奏版。六首原创配乐轮换，按击杀卡点。集锦连续滚动，历史支持列表和网格。
-- **[热力图](docs/heatmaps.md)**　按地图比较击杀、死亡和停留。可选 [ProHeat.zip](https://github.com/Micuks/cs2-highlights/releases/download/v0.2.0/ProHeat.zip) 收录 12 位选手的 326 份正式赛单图统计，另外提供年度前五的 FACEIT 战绩。天梯快照没有坐标。
+## 沙二 · AK-47 五杀
 
-[升级和可选包安装](USAGE.md#可选包) · [发布说明](https://github.com/Micuks/cs2-highlights/releases/tag/v0.2.0)
+[![点击下载完整五杀视频，页面动图展示最后两次击杀](assets/demo.webp)](https://github.com/Micuks/cs2-highlights/releases/download/v0.2.0/dust-ii-ace-1080p60.mp4)
 
-## 沙二 · 三杀
+[下载完整回合精剪 · 17.4 秒 · 1920 × 1080 · 60 fps](https://github.com/Micuks/cs2-highlights/releases/download/v0.2.0/dust-ii-ace-1080p60.mp4)
 
-[![Dust II 实战三杀，点击下载 60 fps MP4](assets/demo.webp)](https://github.com/Micuks/cs2-highlights/releases/download/v0.1.0/dust-ii-3k.mp4)
-
-[下载 8.35 秒的 60 fps MP4](https://github.com/Micuks/cs2-highlights/releases/download/v0.1.0/dust-ii-3k.mp4)。公开样片取自真实对局，另做了裁切、精剪和静音，右下角计数用于演示。日常录制保留 1080p 游戏画面和游戏声音。
+样片取自真实对局。为保护玩家隐私，公开版样片移除了声音，用计数和进度条遮住了昵称与击杀栏。日常录制保留游戏原声和 HUD，分享前请检查聊天和队友语音。
 
 ## 快速开始
 
-支持 **Windows 11 x64** 和可使用 AMD AMF 硬编的 Radeon 显卡。当前版本只接入 AMD 编码器。需安装 [.NET 8 的 Desktop Runtime 和 ASP.NET Core Runtime](https://dotnet.microsoft.com/download/dotnet/8.0)，均选 Windows x64。
+需要 **Windows 11 x64**、支持 AMD AMF 硬编的 **Radeon** 显卡，以及 [.NET 8 Desktop Runtime 和 ASP.NET Core Runtime](https://dotnet.microsoft.com/download/dotnet/8.0) 的 x64 版本。当前仅支持 AMD 编码器。
 
-关闭 CS2。下载并解压 Windows 版，在解压后的 `CS2Highlights` 文件夹中打开 PowerShell，确认脚本内容后运行以下命令。
+关闭 CS2，解压主程序。在包含 `CsHighlights.exe` 的目录打开 PowerShell，检查脚本后逐条运行。
 
 ```powershell
 .\Get-FFmpeg.ps1
@@ -34,39 +32,53 @@ Local CS2 highlights for Windows 11 and AMD Radeon. Saves your 3K+ rounds to one
 .\Install.ps1 -DesktopShortcut
 ```
 
-第一条命令会下载并核验指定版本的 FFmpeg。第二条只检查环境。检查通过后再执行第三条。安装后正常开游戏，Steam 和完美世界平台均通过 CS2 本身的游戏状态接口识别。详见 [Usage](USAGE.md)，包含手动选择游戏目录、离线安装和停用步骤。
+第一条下载并校验 FFmpeg。第二条检查环境，通过后再执行第三条。安装完成后正常启动 CS2，Steam 和完美世界平台均可使用。已有旧版请先看[升级步骤](USAGE.md#从-v010-升级)。
 
-## 对局中
+### 进游戏后怎么看录制状态？
 
-![顶部悬浮条的待命、录制、等待数据、关闭四种状态](assets/notch.png)
+看游戏窗口的**顶部正中央**。第一次显示时会短暂展开，通常约 4 秒，随后只留一条细色线。在游戏菜单里把鼠标移到色线上即可展开。切回桌面后自动隐藏。
 
-顶部正中的小色条显示录制状态。绿色待命，红色代表编码器正在出帧，黄色提示等待或异常，灰色表示已关闭。按 **Ctrl + Alt + F9** 快速开关，或按 Esc 放出鼠标，移到窗口正上方点击开关。
+[![悬浮条的四种状态。每种状态下方是平时实际看到的小色线](assets/notch.png)](assets/notch.png)
 
-- 只认本人同一回合的三杀及以上。回合内的三次击杀相隔较远也算。
-- 每次击杀前留约 5 秒，后留约 3 秒。合并重叠窗口，同一局的多个达标回合合成一个 MP4。
-- 游戏中使用内存滚动缓存。只采集 CS2 窗口和进程播放的声音，包括游戏内语音。不会录入整个桌面或打开麦克风。视频保存在本机，工具不会自动上传。
+绿灯待命，红灯表示正在编码，黄色表示等待数据或异常，灰色表示已关闭。**Ctrl + Alt + F9 会切换录制开关**，查看状态无需按快捷键。独占全屏可能遮挡悬浮条。
 
-## 局末回看
+### 什么样的击杀会留下来？
 
-![原生集锦播放器](assets/layout.png)
+只看本人同一回合内的击杀，达到三杀就保留，击杀之间可以相隔很久。每次击杀前留约 5 秒、后留约 3 秒，重叠区间自动合并。文件保存在 Windows 的「视频 → CS2 Highlights」，同名 JSON 记录回合和击杀位置。
 
-**集锦播放** 按回合跳转，时间轴上的红点对应击杀。点击「打开文件位置」定位原片，也可以只导出当前回合。点「分享」可复制视频文件、本地路径，或调用 Windows 分享面板。
+## 集锦和原片分开看
 
-**历史对局** 按时间倒序显示每局最高击杀、回合、时长和大小。切到历史页会暂停视频，按 Esc 可回到原来的位置。新对局开始时播放器会自动退出。
+安装可选的 [History.zip](https://github.com/Micuks/cs2-highlights/releases/download/v0.2.0/History.zip) 后，退出游戏、接通电源且负载较低时，后台会保留原片，另做原声精剪和节奏版。节奏版轮换六首原创配乐，按击杀卡点，在转场处加入轻微动态模糊。只做自动剪辑无需 CS Demo Manager。[启用自动剪辑](USAGE.md#可选包)
 
-| 历史对局 | 分享单回合或整局 |
-| --- | --- |
-| [![历史对局](assets/history.png)](assets/history.png) | [![分享面板](assets/share.png)](assets/share.png) |
+[![集锦页。按生成时间或对局时间连续浏览，右上角音符表示有节奏版](assets/gallery.png)](assets/gallery.png)
 
-以上为 v0.1.0 原生播放器截图，使用脱敏样片和测试数据生成。日期和历史列表仅作演示。
+**集锦**按生成时间或对局时间排序，可筛选 3K、4K、5K+。**历史对局**保留原片，支持列表和网格两种视图。点列表中的回合号可以直接跳到那一段。
 
-## 工作原理与边界
+[![历史对局列表。按地图、时间、最高击杀和回合查找原片](assets/history.png)](assets/history.png)
 
-CS2 Game State Integration → 本机回合判定 → Windows Graphics Capture + WASAPI → AMD AMF H.264 → FFmpeg 封装 MP4 → WPF 播放器。
+### 完美老对局还能补吗？
 
-- 本机 GSI 接收端只监听 `127.0.0.1:38573`。工具不注入游戏进程、不更改启动参数。悬浮条为独立窗口，独占全屏下可能被遮挡。
-- 击杀标记依赖游戏状态更新。断线、合并上报、旁观切换和录制中断可能导致标记重合或缺失。实时录制只依赖游戏状态。
-- 硬编目标 1080p60、12 Mbit/s。硬编失败时停止采集，不回退 CPU 软编码。实际帧率开销取决于显卡负载、驱动和窗口模式。
-- 播放器使用 WPF 与系统媒体组件。没有 Electron、WebView 或云端推理依赖。
+连接自己的完美账号后，历史任务会核对近三个月的战报，尝试下载可用的 Demo。Demo 不可用时，还会查找本人的「完美时刻」。平台有时只保留一局中的一个回合，播放器会标明还缺几回合。
 
-[从源码构建和验证](USAGE.md#build) · [问题反馈](https://github.com/Micuks/cs2-highlights/issues)
+- **有短片**就能用对应回合补集锦，清晰度取决于平台片源。
+- **只有 Demo**可以分析击杀和站位。公开版 v0.2.0 不会自动启动 CS2 回放录制。
+- **只有战报**可以确认连杀次数，无法还原第一视角画面。集锦数量因此可能少于战报中的达标局数。
+
+在线同步需要完整历史模式和单独的运行环境。自动下载的 Demo 缓存默认保留三个月，未成片的达标对局默认受保护。[配置完美同步与缓存](USAGE.md#可选包)
+
+## 热力图 · 和职业选手对比
+
+[![沙二停留热力图。左侧是个人样本，右侧是 ZywOo 的正式赛样本](assets/heatmap.png)](assets/heatmap.png)
+
+按地图查看击杀、死亡和停留时间，可筛选阵营、回合阶段和楼层。新 Demo 解析完成后，统计会增量更新。
+
+安装 [ProHeat.zip](https://github.com/Micuks/cs2-highlights/releases/download/v0.2.0/ProHeat.zip) 后，可与 ZywOo、donk、m0NESY 等选手并排对比。v0.2.0 的离线包收录了 12 位选手的 326 份正式赛单图统计。年度前五的 FACEIT 天梯战绩单独展示，快照不含位置坐标。[热力图说明与样本范围](docs/heatmaps.md)
+
+## 录制与隐私
+
+- CS2 Game State Integration 只向本机 `127.0.0.1:38573` 发送状态。工具不注入游戏进程，不修改启动参数。断线、状态合并上报或旁观切换可能影响击杀标记。
+- Windows Graphics Capture 只采集 CS2 窗口。WASAPI 只采集游戏进程声音，包括游戏内语音。工具不采集整个桌面，不打开麦克风，也不会自动上传视频。
+- 游戏中使用内存滚动缓存，目标为 AMD AMF H.264、1080p60、12 Mbit/s。硬编失败会停止采集。帧率开销取决于显卡负载、驱动和窗口模式。
+- 播放器使用 WPF 与 Windows 媒体组件，无需 Electron。上图取自 v0.2.0 客户端的离屏演示会话。列表日期已替换，播放区使用同一对局对应时刻的脱敏视频帧，热力图展示本机样本。
+
+[完整使用指南](USAGE.md) · [从源码构建和验证](USAGE.md#build) · [问题反馈](https://github.com/Micuks/cs2-highlights/issues)
