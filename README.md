@@ -2,7 +2,7 @@
 
 **打完一局，直接回看你的三杀、四杀和五杀。** 游戏中自动记录第一视角，局末把达标回合合成一个 MP4。新对局无需下载 Demo，也不用重放整局。
 
-[**下载 Windows x64 版**](https://github.com/Micuks/cs2-highlights/releases/download/v0.2.0/CS2Highlights-win-x64.zip)　·　[安装指南](USAGE.md)　·　[五杀原声样片 · 1080p60](https://github.com/Micuks/cs2-highlights/releases/download/v0.2.0/dust-ii-ace-1080p60-audio.mp4)　·　[版本说明与校验值](https://github.com/Micuks/cs2-highlights/releases/tag/v0.2.0)
+[**下载 Windows x64 版**](https://github.com/Micuks/cs2-highlights/releases/download/v0.2.0/CS2Highlights-win-x64.zip)　·　[安装指南](USAGE.md)　·　[▶ 五杀原声样片](#沙二--ak-47-五杀)　·　[版本说明与校验值](https://github.com/Micuks/cs2-highlights/releases/tag/v0.2.0)
 
 [![播放页。左侧按回合选片，时间轴红点标出每次击杀](assets/layout.png)](assets/layout.png)
 
@@ -14,11 +14,13 @@
 
 ## 沙二 · AK-47 五杀
 
-[![点击下载带游戏原声的完整五杀视频，动图展示最后两次击杀](assets/demo.webp)](https://github.com/Micuks/cs2-highlights/releases/download/v0.2.0/dust-ii-ace-1080p60-audio.mp4)
+点击播放，再点播放器里的喇叭开启游戏原声。
 
-[**下载游戏原声版 MP4** · 17.4 秒 · 1080p60 · 48 kHz 立体声](https://github.com/Micuks/cs2-highlights/releases/download/v0.2.0/dust-ii-ace-1080p60-audio.mp4)
+https://github.com/user-attachments/assets/0a541c21-3bed-41be-99ba-adac46ec1a75
 
-上方动图无声，点击下载 MP4 可听到这局的 AK 连射、脚步和下包播报。公开样片单独压低了队友语音，遮住了昵称和击杀栏。日常录制保留游戏原声和 HUD，分享前请检查聊天和队友语音。
+17.4 秒 · 1080p60 · 48 kHz 立体声　[下载 MP4](https://github.com/Micuks/cs2-highlights/releases/download/v0.2.0/dust-ii-ace-1080p60-audio.mp4)
+
+公开样片单独压低了队友语音，遮住了昵称和击杀栏。日常录制保留游戏原声和 HUD，分享前请检查聊天和队友语音。
 
 ## 快速开始
 
